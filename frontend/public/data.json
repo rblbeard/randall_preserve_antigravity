@@ -1,6 +1,24 @@
 {
   "feed": [
     {
+      "id": "wake-up-newport-chamber-randall-preserve-update-2026",
+      "category": "LOCAL",
+      "date": "December 01, 2026",
+      "title": "Newport Beach Chamber Hosts 'Wake Up! Newport' Forum Spotlighting Randall Preserve",
+      "summary": "The Newport Beach Chamber of Commerce announced that its December 3, 2026 'Wake Up! Newport' morning meeting at the Newport Beach Community Room will feature Coastal Corridor Alliance President Terry Welsh. The civic forum will focus on the status and vision for the 387-acre Randall Preserve, providing local business leaders and residents with updates on ongoing oil field decontamination, coastal resilience plans, and the phased transition toward public access. The breakfast event offers community stakeholders a direct briefing on collaborative stewardship alongside neighboring municipalities.",
+      "source": "Newport Beach Chamber of Commerce",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-fairview-park-restoration-schedule-december-2026",
+      "category": "LOCAL",
+      "date": "December 01, 2026",
+      "title": "Coastal Corridor Alliance Expands Native Habitat Restoration Sessions into December",
+      "summary": "The Coastal Corridor Alliance, in coordination with regional watershed programs, announced an expanded December 2026 schedule for weekly volunteer habitat restoration and native gardening at Fairview Park in Costa Mesa. Stewardship workdays invite local residents to remove invasive weeds, clear debris, and maintain native flora vital to coastal sage scrub and vernal pool ecosystems. The initiative builds a trained volunteer corps and restores regional green corridors buffering the adjacent Randall Preserve while active on-site brownfield remediation continues.",
+      "source": "H2OC Stormwater Program",
+      "sentiment": "POSITIVE"
+    },
+    {
       "id": "enc-appeal-granted-westcliff-denied-2026",
       "category": "OFFICIAL",
       "date": "November 24, 2026",
@@ -1131,268 +1149,268 @@
   "birds": {
     "recentSightings": [
       {
-        "species": "Anna's Hummingbird",
-        "sciName": "Calypte anna",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg/330px-Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Allen's Hummingbird",
-        "sciName": "Selasphorus sasin",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Allen%27s_Hummingbird_Selasphorus_sasin_%2832540935410%29.jpg/330px-Allen%27s_Hummingbird_Selasphorus_sasin_%2832540935410%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Black Phoebe",
-        "sciName": "Sayornis nigricans",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Black_phoebe_%28Sayornis_nigricans_aquaticus%29_Palopo.jpg/330px-Black_phoebe_%28Sayornis_nigricans_aquaticus%29_Palopo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Ruby-crowned Kinglet",
-        "sciName": "Corthylio calendula",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Regulus_calendula_MP_3.jpg/330px-Regulus_calendula_MP_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Hermit Thrush",
-        "sciName": "Catharus guttatus",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Hermit_thrush_%2810787%29.jpg/330px-Hermit_thrush_%2810787%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Lesser Goldfinch",
-        "sciName": "Spinus psaltria",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg/330px-Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "White-crowned Sparrow",
-        "sciName": "Zonotrichia leucophrys",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
+        "species": "Blue-winged Teal",
+        "sciName": "Spatula discors",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
         "count": 2,
-        "lat": 33.646448,
-        "lng": -117.9395306,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/White-crowned-Sparrow.jpg/330px-White-crowned-Sparrow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Blue-Winged_Teal.jpg/330px-Blue-Winged_Teal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Spotted Towhee",
-        "sciName": "Pipilo maculatus",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Spotted_Towhee_%2832684403303%29.jpg/330px-Spotted_Towhee_%2832684403303%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Yellow-rumped Warbler",
-        "sciName": "Setophaga coronata",
-        "location": "Canyon Park, Costa Mesa",
-        "date": "2026-11-30 13:05",
-        "count": 1,
-        "lat": 33.646448,
-        "lng": -117.9395306,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg/330px-Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Surf Scoter",
-        "sciName": "Melanitta perspicillata",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
+        "species": "Gadwall",
+        "sciName": "Mareca strepera",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
         "count": 2,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Surf_Scoter_Drake_LBI.png/330px-Surf_Scoter_Drake_LBI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Gadwall-Anas-strepera.jpg/330px-Gadwall-Anas-strepera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Rock Pigeon",
-        "sciName": "Columba livia",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 55,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "species": "American Wigeon",
+        "sciName": "Mareca americana",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 3,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg/330px-Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/American_Wigeon_Male.jpg/330px-American_Wigeon_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Sanderling",
-        "sciName": "Calidris alba",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 35,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "species": "Mallard",
+        "sciName": "Anas platyrhynchos",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 2,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sanderling_%28Calidris_alba%29_in_Breeding_Plumage_in_the_Delaware_Bay_-_Heislerville_WMA_-_Cumberland_County_-_New_Jersey_-_May_2026.jpg/330px-Sanderling_%28Calidris_alba%29_in_Breeding_Plumage_in_the_Delaware_Bay_-_Heislerville_WMA_-_Cumberland_County_-_New_Jersey_-_May_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Anas_platyrhynchos_male_female_quadrat.jpg/330px-Anas_platyrhynchos_male_female_quadrat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Heermann's Gull",
-        "sciName": "Larus heermanni",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 45,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "species": "American Coot",
+        "sciName": "Fulica americana",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 42,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Larus_heermanni13.JPG/330px-Larus_heermanni13.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/American_coot_in_Prospect_Park_%2806152%29.jpg/330px-American_coot_in_Prospect_Park_%2806152%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Ring-billed Gull",
-        "sciName": "Larus delawarensis",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 5,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "species": "Bonaparte's Gull",
+        "sciName": "Chroicocephalus philadelphia",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 2,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Larus-delawarensis-021.jpg/330px-Larus-delawarensis-021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Western Gull",
-        "sciName": "Larus occidentalis",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 75,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg/330px-Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "American Herring Gull",
-        "sciName": "Larus smithsonianus",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 1,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Herring_Gull_Very_Close.jpg/330px-Herring_Gull_Very_Close.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Royal Tern",
-        "sciName": "Thalasseus maximus",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 1,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Royal_Tern.jpg/330px-Royal_Tern.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bonaparte%27s_Gull_in_breeding_plumage_-_52016973462.jpg/330px-Bonaparte%27s_Gull_in_breeding_plumage_-_52016973462.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
         "species": "Western Grebe",
         "sciName": "Aechmophorus occidentalis",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 16,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 3,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Western_Grebe_swimming.jpg/330px-Western_Grebe_swimming.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Clark's Grebe",
-        "sciName": "Aechmophorus clarkii",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 2,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "species": "American Crow",
+        "sciName": "Corvus brachyrhynchos",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 8,
+        "lat": 33.665704,
+        "lng": -117.94634,
         "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clark%27s_grebe2.jpg/330px-Clark%27s_grebe2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Corvus-brachyrhynchos-001.jpg/330px-Corvus-brachyrhynchos-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "American Goldfinch",
+        "sciName": "Spinus tristis",
+        "location": "92626, Costa Mesa US-CA (33.6657,-117.9463)",
+        "date": "2026-12-01 15:30",
+        "count": 1,
+        "lat": 33.665704,
+        "lng": -117.94634,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Carduelis_tristis_-Michigan%2C_USA_-male-8.jpg/330px-Carduelis_tristis_-Michigan%2C_USA_-male-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Cassin's Kingbird",
+        "sciName": "Tyrannus vociferans",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 1,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tyrannus_vociferans_163482312_%28cropped%29.jpg/330px-Tyrannus_vociferans_163482312_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Swinhoe's White-eye",
+        "sciName": "Zosterops simplex",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 2,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Resting_Zosterops_japonicus.jpg/330px-Resting_Zosterops_japonicus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Western Bluebird",
+        "sciName": "Sialia mexicana",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 2,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Western_bluebird_%28male%29.jpg/330px-Western_bluebird_%28male%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "American Pipit",
+        "sciName": "Anthus rubescens",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 3,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anthus_rubescens_-Harney_County%2C_Oregon%2C_USA-8.jpg/330px-Anthus_rubescens_-Harney_County%2C_Oregon%2C_USA-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "House Finch",
+        "sciName": "Haemorhous mexicanus",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 7,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/House_finch_%2833688%292.jpg/330px-House_finch_%2833688%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "White-crowned Sparrow",
+        "sciName": "Zonotrichia leucophrys",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 6,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/White-crowned-Sparrow.jpg/330px-White-crowned-Sparrow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Yellow-rumped Warbler",
+        "sciName": "Setophaga coronata",
+        "location": "Le Bard Park",
+        "date": "2026-12-01 15:22",
+        "count": 4,
+        "lat": 33.6647858,
+        "lng": -117.9491702,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg/330px-Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Anna's Hummingbird",
+        "sciName": "Calypte anna",
+        "location": "Flying above wetlands and wildlife",
+        "date": "2026-12-01 12:59",
+        "count": null,
+        "lat": 33.6443656,
+        "lng": -117.9807096,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg/330px-Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Brant",
+        "sciName": "Branta bernicla",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
+        "count": 30,
+        "lat": 33.614765,
+        "lng": -117.934886,
+        "notable": false,
+        "imageUrl": null
+      },
+      {
+        "species": "Snowy Plover",
+        "sciName": "Anarhynchus nivosus",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
+        "count": 3,
+        "lat": 33.614765,
+        "lng": -117.934886,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Snowy_Plover_Morro_Strand.jpg/330px-Snowy_Plover_Morro_Strand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Least Sandpiper",
+        "sciName": "Calidris minutilla",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
+        "count": 4,
+        "lat": 33.614765,
+        "lng": -117.934886,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Least_Sandpiper_Foraging.png/330px-Least_Sandpiper_Foraging.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "American Herring Gull",
+        "sciName": "Larus smithsonianus",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
+        "count": 1,
+        "lat": 33.614765,
+        "lng": -117.934886,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Herring_Gull_Very_Close.jpg/330px-Herring_Gull_Very_Close.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Forster's Tern",
+        "sciName": "Sterna forsteri",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
+        "count": 3,
+        "lat": 33.614765,
+        "lng": -117.934886,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Forster%27s_Tern%2C_Horicon_NWR%2C_Wisconsin.jpg/330px-Forster%27s_Tern%2C_Horicon_NWR%2C_Wisconsin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Royal Tern",
+        "sciName": "Thalasseus maximus",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
+        "count": 1,
+        "lat": 33.614765,
+        "lng": -117.934886,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Royal_Tern.jpg/330px-Royal_Tern.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
         "species": "Red-throated Loon",
         "sciName": "Gavia stellata",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
+        "location": "Newport Beach--municipal beaches",
+        "date": "2026-12-01 05:45",
         "count": 1,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
+        "lat": 33.614765,
+        "lng": -117.934886,
         "notable": false,
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Red-throated_diver_%28Gavia_stellata%29_breeding_Rif.jpg/330px-Red-throated_diver_%28Gavia_stellata%29_breeding_Rif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Pacific Loon",
-        "sciName": "Gavia pacifica",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 6,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/PacificLoon24.jpg/330px-PacificLoon24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Common Loon",
-        "sciName": "Gavia immer",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 2,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg/330px-Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Brandt's Cormorant",
-        "sciName": "Urile penicillatus",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 2,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Brandt%27s_Cormorant.jpg/330px-Brandt%27s_Cormorant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Pelagic Cormorant",
-        "sciName": "Urile pelagicus",
-        "location": "Newport Pier",
-        "date": "2026-11-30 11:45",
-        "count": 1,
-        "lat": 33.6059343,
-        "lng": -117.9312801,
-        "notable": false,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pelagic_Cormorant_flying.jpg/330px-Pelagic_Cormorant_flying.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       }
     ],
     "notableSightings": [
@@ -1419,15 +1437,15 @@
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Long-tailed-duck.jpg/330px-Long-tailed-duck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
-        "species": "Little Blue Heron",
-        "sciName": "Egretta caerulea",
-        "location": "Bolsa Chica Ecological Reserve",
-        "date": "2026-11-30 13:04",
+        "species": "Yellow-crowned Night Heron",
+        "sciName": "Nyctanassa violacea",
+        "location": "IRWD San Joaquin Marsh & Wildlife Sanctuary",
+        "date": "2026-11-30 13:30",
         "count": 1,
-        "lat": 33.7026531,
-        "lng": -118.050735,
+        "lat": 33.6637274,
+        "lng": -117.8426814,
         "notable": true,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Little_Blue_Fly-By.png/330px-Little_Blue_Fly-By.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Yellow-crowned_Night_Heron_%28Nyctanassa_violacea%29_perched_on_a_cedar_-_Cape_May_County%2C_New_Jersey%2C_USA.png/330px-Yellow-crowned_Night_Heron_%28Nyctanassa_violacea%29_perched_on_a_cedar_-_Cape_May_County%2C_New_Jersey%2C_USA.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
         "species": "Long-tailed Duck",
@@ -1450,17 +1468,6 @@
         "lng": -118.050735,
         "notable": true,
         "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Long-tailed-duck.jpg/330px-Long-tailed-duck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      },
-      {
-        "species": "Little Blue Heron",
-        "sciName": "Egretta caerulea",
-        "location": "Bolsa Chica Ecological Reserve",
-        "date": "2026-11-30 13:04",
-        "count": 1,
-        "lat": 33.7026531,
-        "lng": -118.050735,
-        "notable": true,
-        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Little_Blue_Fly-By.png/330px-Little_Blue_Fly-By.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
       },
       {
         "species": "Little Blue Heron",
@@ -1527,11 +1534,22 @@
         "lng": -117.9395199,
         "notable": true,
         "imageUrl": null
+      },
+      {
+        "species": "Greater White-fronted x Canada Goose (hybrid)",
+        "sciName": "Anser albifrons x Branta canadensis",
+        "location": "Mile Square Regional Park, Fountain Valley",
+        "date": "2026-11-29 12:09",
+        "count": 1,
+        "lat": 33.7246609,
+        "lng": -117.9395199,
+        "notable": true,
+        "imageUrl": null
       }
     ],
     "speciesCount": 40,
-    "lastBirdUpdate": "2026-12-01T03:30:34.091Z",
+    "lastBirdUpdate": "2026-12-02T11:33:33.474Z",
     "source": "eBird · Cornell Lab of Ornithology"
   },
-  "lastUpdated": "2026-12-01T03:30:34.091Z"
+  "lastUpdated": "2026-12-02T11:33:33.474Z"
 }
