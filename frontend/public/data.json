@@ -1,0 +1,1645 @@
+{
+  "feed": [
+    {
+      "id": "cm-council-andrade-vallarta-20261209",
+      "category": "OFFICIAL",
+      "date": "December 09, 2026",
+      "title": "Open Space Advocate Angely Andrade Vallarta Seated on Costa Mesa City Council",
+      "summary": "Costa Mesa certified its election results and seated newly elected council members, including former Planning Commissioner Angely Andrade Vallarta alongside Mayor Mike Buley. Andrade Vallarta previously emerged as an outspoken champion for habitat conservation bordering the Randall Preserve, urging the Newport-Mesa Unified School District to preserve rather than develop its adjacent 11.36-acre parcel. Her transition to the dais places an active proponent of Westside open-space connectivity into municipal leadership.",
+      "source": "City of Costa Mesa",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "spon-weekly-randall-preserve-watch-2026",
+      "category": "LOCAL",
+      "date": "December 05, 2026",
+      "title": "Civic Watchdog Review Spotlights Randall Preserve Access Timelines and Vernal Pool Protection",
+      "summary": "Newport Beach community organization Still Protecting Our Newport (SPON) featured the Randall Preserve in its weekly community briefing following updates from Coastal Corridor Alliance leadership. The broadcast examined restoration progress across the 387-acre site, emphasized safeguards for sensitive vernal pool complexes, and polled residents regarding phased public trail access.",
+      "source": "Still Protecting Our Newport (SPON)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "newport-council-sea-level-rise-study-20261208",
+      "category": "OFFICIAL",
+      "date": "December 08, 2026",
+      "title": "Newport Beach Council Considers First Citywide Sea Level Rise Vulnerability Study",
+      "summary": "The Newport Beach City Council placed Resolution No. 2026-113 on its December 8 consent calendar to accept grant funds from the California Ocean Protection Council and contract engineering firm Moffatt & Nichol for a citywide Sea Level Rise Vulnerability Assessment. The study will evaluate coastal infrastructure and wetland transition zones against long-term flood hazards to meet state climate resilience mandates. Community advocacy groups emphasized the assessment's importance for low-lying areas following repeated El Niño storm surges and record king tides.",
+      "source": "Newport Signal",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "coastal-commission-newport-meeting-20261206",
+      "category": "OFFICIAL",
+      "date": "December 06, 2026",
+      "title": "Coastal Commission Convenes in Newport Beach on Regional Sand Management and Sea Level Rise Adaptation",
+      "summary": "The California Coastal Commission met at the Newport Beach Civic Center to review a multi-agency 10-year regional sediment management plan coordinating Orange County Public Works, Newport Beach, Huntington Beach, and state agencies. The program establishes protocols to reuse clean, excavated beach-quality sand from regional flood-control and infrastructure projects for coastal nourishment rather than disposal in landfills. Commissioners also reviewed fee waivers for emergency El Niño shoreline protections and considered updated local coastal program adaptation guidelines.",
+      "source": "California Coastal Commission",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "costa-mesa-fairview-park-meeting-cancelled-dec2026",
+      "category": "OFFICIAL",
+      "date": "December 04, 2026",
+      "title": "Costa Mesa Cancels December Fairview Park Steering Committee Meeting",
+      "summary": "The City of Costa Mesa posted an official cancellation notice for the Fairview Park Steering Committee meeting scheduled for December 9, 2026. The cancellation follows the city's recent decision to pause updates to the Fairview Park Master Plan in response to California Department of Fish and Wildlife guidance regarding sensitive habitat buffers. The delay provides additional time to coordinate regional conservation objectives and trail connectivity along the Santa Ana River corridor adjacent to the Randall Preserve.",
+      "source": "City of Costa Mesa",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cca-sacred-lands-genga-update-2026",
+      "category": "OFFICIAL",
+      "date": "November 19, 2026",
+      "title": "Coastal Corridor Alliance Spotlights Sacred Lands Listing and Tribal Partnership for Randall Preserve",
+      "summary": "The Coastal Corridor Alliance issued an official update detailing that the 387-acre Randall Preserve is formally listed on the California Native American Heritage Commission Sacred Lands file. In close collaboration with the Mountains Recreation and Conservation Authority and Native Nations leadership, work is progressing to establish sacred site protections, cultural resource preservation, and an official tribal name reflecting the ancestral village of Genga. The property continues to serve as an irreplaceable cultural and ecological bridge connecting surrounding regional parklands.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "sea-sage-audubon-winter-surveys-2026",
+      "category": "LOCAL",
+      "date": "December 03, 2026",
+      "title": "Sea & Sage Audubon Schedules Winter Estuary Tours and Marsh Monitoring",
+      "summary": "Sea & Sage Audubon Society finalized its winter field trip and wildlife survey calendar across the coastal estuary corridor, scheduling pontoon boat surveys departing from the West Coast Highway Sea Scout Base alongside guided walks. The field outings are coordinated to monitor resident and seasonally migrating shorebirds, waterfowl, and raptors during peak winter high-water conditions. The programs also support regional avian monitoring data as wetland restoration projects advance throughout the coastal basin.",
+      "source": "Sea & Sage Audubon Society",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "nbc-december-restoration-programs-2026",
+      "category": "LOCAL",
+      "date": "December 04, 2026",
+      "title": "Newport Bay Conservancy Opens December Native Plant and Wetland Restoration Series",
+      "summary": "The Newport Bay Conservancy launched its December schedule of public conservation workdays, focusing on native habitat restoration at Lower Constellation and hands-on propagation at the Back Bay Science Center native plant nursery. The volunteer sessions are targeted at removing invasive flora and expanding native buffer zones adjacent to vulnerable coastal wetlands. In addition, naturalists are hosting guided public educational kayak outings to survey winter shorebirds and marine life throughout the ecological reserve.",
+      "source": "Newport Bay Conservancy",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "newport-beach-council-approves-sand-replenishment-extension",
+      "category": "OFFICIAL",
+      "date": "November 17, 2026",
+      "title": "Newport Beach Council Approves Contract Extension for West Newport Sand Replenishment",
+      "summary": "The Newport Beach City Council voted to approve an extension of the West Newport Beach Sand Replenishment Project contract with Jeremy Harris Construction, authorizing crews to extract and place additional sand along eroded shorelines between 36th and 62nd streets. Crews have already hauled thousands of cubic yards of sediment from the Santa Ana River mouth to reinforce over five miles of protective sand berms near the preserve. The expedited work is intended to clear flood channels at the river mouth while fortifying coastal infrastructure against winter El Niño storm surges.",
+      "source": "The Balboa Local",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "feed-20261123-west-coyote-hills",
+      "category": "LOCAL",
+      "date": "November 23, 2026",
+      "title": "Conservationists Apply Randall Preserve Acquisition Playbook to Fullerton's West Coyote Hills",
+      "summary": "In an examination of ongoing efforts to protect the 500-acre West Coyote Hills oil field in northern Orange County, conservation advocates highlighted the preservation of Newport Beach's Randall Preserve as an essential blueprint. Coastal Corridor Alliance stewardship consultant Melanie Schlotterbeck emphasized that securing fragile open spaces against looming development requires creative and persistent coalition building. Advocates argue that turning the active petroleum site into a sanctuary will safeguard regional wildlife connectivity much like the transformation underway along the Santa Ana River corridor.",
+      "source": "Environmental Health News",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "wake-up-newport-chamber-randall-preserve-update-2026",
+      "category": "LOCAL",
+      "date": "December 01, 2026",
+      "title": "Newport Beach Chamber Hosts 'Wake Up! Newport' Forum Spotlighting Randall Preserve",
+      "summary": "The Newport Beach Chamber of Commerce announced that its December 3, 2026 'Wake Up! Newport' morning meeting at the Newport Beach Community Room will feature Coastal Corridor Alliance President Terry Welsh. The civic forum will focus on the status and vision for the 387-acre Randall Preserve, providing local business leaders and residents with updates on ongoing oil field decontamination, coastal resilience plans, and the phased transition toward public access. The breakfast event offers community stakeholders a direct briefing on collaborative stewardship alongside neighboring municipalities.",
+      "source": "Newport Beach Chamber of Commerce",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-fairview-park-restoration-schedule-december-2026",
+      "category": "LOCAL",
+      "date": "December 01, 2026",
+      "title": "Coastal Corridor Alliance Expands Native Habitat Restoration Sessions into December",
+      "summary": "The Coastal Corridor Alliance, in coordination with regional watershed programs, announced an expanded December 2026 schedule for weekly volunteer habitat restoration and native gardening at Fairview Park in Costa Mesa. Stewardship workdays invite local residents to remove invasive weeds, clear debris, and maintain native flora vital to coastal sage scrub and vernal pool ecosystems. The initiative builds a trained volunteer corps and restores regional green corridors buffering the adjacent Randall Preserve while active on-site brownfield remediation continues.",
+      "source": "H2OC Stormwater Program",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "enc-appeal-granted-westcliff-denied-2026",
+      "category": "OFFICIAL",
+      "date": "November 24, 2026",
+      "title": "Newport Beach City Council Grants ENC Appeal, Denies 30-Unit Westcliff Townhome Development",
+      "summary": "The Newport Beach City Council voted 5-0 to grant the Environmental Nature Center's appeal, overturning the Planning Commission's prior approval of the 30-unit Westcliff at Dover townhome project. Council members cited serious concerns regarding the 44-foot building heights, which would alter community character and compromise the privacy and security of the adjacent outdoor nature preschool and restored native habitats. The decision effectively halts developer D.R. Horton's plans for the 1.5-acre parcel abutting the educational nature reserve on 16th Street.",
+      "source": "Daily Pilot / Los Angeles Times",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "magnolia-coast-demolition-grading-nov-2026",
+      "category": "LOCAL",
+      "date": "November 26, 2026",
+      "title": "Demolition and Grading Begin at Magnolia Coast Across Santa Ana River",
+      "summary": "Demolition and grading operations have commenced at the 29-acre former Magnolia Tank Farm site at Magnolia Street and Banning Avenue following final sign-off from the California Coastal Commission. Situated directly across the Santa Ana River from the Randall Preserve, the site plan was submitted in November 2026 ahead of planned coastal restoration, park space, and residential construction. Regional conservationists continue tracking adjacent land-use developments within the shared estuarine corridor.",
+      "source": "Christina Shaw Group",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "randall-preserve-newport-crest-access-nov-2026",
+      "category": "LOCAL",
+      "date": "November 26, 2026",
+      "title": "Adopted Management Plan Designates 17th Street as Primary Access Gateway",
+      "summary": "A local land-use review for the adjacent Newport Crest community confirmed that public vehicular access and designated parking for the Randall Preserve will be located solely off 17th Street. The preserve remains fenced off to the public while oil field remediation continues under state regulatory oversight, with the earliest small-group guided tours projected for 2028. Potential pedestrian trail connections through Sunset Ridge Park remain slated for evaluation in subsequent phases.",
+      "source": "Max Shapiro Real Estate Review",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "feed-sunset-ridge-pollinator-restoration-2026",
+      "category": "LOCAL",
+      "date": "November 18, 2026",
+      "title": "Pollinator Habitat Restoration Completed at Sunset Ridge Park",
+      "summary": "Volunteers with conservation group Wildlife Jewels planted approximately 120 native plants at Sunset Ridge Park in Newport Beach to expand habitat for monarch butterflies and local hummingbirds. The installation enhances coastal sage scrub and pollinator resources on the bluff-top park directly adjacent to the Randall Preserve. Conservationists highlighted the effort as an important ecological stepping stone within the broader Santa Ana River coastal corridor.",
+      "source": "Wildlife Jewels",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "feed-thanksgiving-king-tides-coastal-flooding-2026",
+      "category": "LOCAL",
+      "date": "November 24, 2026",
+      "title": "Thanksgiving King Tides and Elevated Swells Bring Coastal Flooding to Newport Beach",
+      "summary": "Peak astronomical King Tides combined with heavy seasonal swells to trigger coastal flood advisories across Newport Beach and adjacent low-lying coastal zones during Thanksgiving week. The extreme tidal heights put pressure on sand berms and low-lying infrastructure along the Santa Ana River estuary. Coastal researchers emphasized the critical function of undeveloped tidal wetlands, including the Randall Preserve lowlands, in absorbing excess surge and protecting surrounding urban neighborhoods.",
+      "source": "US Harbors",
+      "sentiment": "MIXED"
+    },
+    {
+      "id": "soh-banning-ranch-retrospective-20261120",
+      "category": "LOCAL",
+      "date": "November 20, 2026",
+      "title": "Regional Conservation Group Spotlights Randall Preserve as Blueprint for Open Space Advocacy",
+      "summary": "A regional conservation overview published by Save Orange Hills highlighted the multi-decade campaign to save Banning Ranch and establish the Randall Preserve as a leading precedent for coastal land protection in Southern California. The retrospective detailed how grassroots organizing, the landmark 2017 California Supreme Court ruling under CEQA, and major philanthropic partnerships successfully protected 387 acres of sensitive wetlands and coastal bluffs from residential development. The case study is being used by regional advocates as an operational model for securing remaining threatened parcels across the county.",
+      "source": "Save Orange Hills",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "costa-mesa-fairview-park-master-plan-cdfw-2026",
+      "category": "OFFICIAL",
+      "date": "November 12, 2026",
+      "title": "Costa Mesa Pauses Fairview Park Master Plan Review Following CDFW Warning",
+      "summary": "Costa Mesa officials postponed City Council review of the Fairview Park Master Plan update after receiving a formal letter from the California Department of Fish and Wildlife regarding protected vernal pools. The state agency directed the city to halt model aircraft flights over habitat supporting endangered fairy shrimp, prompting the local soaring society to suspend flights while planners evaluate relocating the airfield east of Placentia Avenue to protect shared coastal corridor habitat.",
+      "source": "Citizen Portal / Orange County Register",
+      "sentiment": "MIXED"
+    },
+    {
+      "id": "mesa-water-randall-preserve-update-20261110",
+      "category": "OFFICIAL",
+      "date": "November 10, 2026",
+      "title": "Mesa Water District Board Reviews Randall Preserve Progress Update",
+      "summary": "The Mesa Water District Board of Directors received an informational progress report on the Randall Preserve during its November 10 public meeting. The report briefed board members on regional watershed management, environmental monitoring, and inter-agency coordination adjacent to the lower Santa Ana River corridor. District officials evaluated the milestones as part of ongoing oversight of local water resources and regional open space preservation.",
+      "source": "Mesa Water District",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "oc-supervisors-hall-of-fame-randalls-2026",
+      "category": "OFFICIAL",
+      "date": "November 18, 2026",
+      "title": "Orange County Board of Supervisors Inducts Frank and Joan Randall into County Hall of Fame",
+      "summary": "The Orange County Board of Supervisors formally approved the 2026 Orange County Hall of Fame class, inducting philanthropists Frank and Joan Randall in the Philanthropy category. The Randalls were honored for their transformative $50 million cornerstone donation that enabled conservation groups to purchase and permanently protect the 387-acre Randall Preserve, formerly Banning Ranch. The fourth annual induction ceremony honoring the inductees is scheduled for December 8, 2026.",
+      "source": "Los Angeles Times",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "reddit-hall-of-fame-randall-preserve-discussion-2026",
+      "category": "SOCIAL",
+      "date": "November 18, 2026",
+      "title": "Community Discussion Celebrates Randall Preserve Benefactors Following Hall of Fame Approval",
+      "summary": "In an online community discussion on r/orangecounty following the Board of Supervisors' vote on the 2026 Hall of Fame class, residents praised the induction of Frank and Joan Randall. Commenters highlighted the couple's landmark gift to save Banning Ranch from dense development, pointing to the coastal preserve as one of Southern California's greatest environmental victories.",
+      "source": "Reddit r/orangecounty",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "feed-costa-mesa-live-work-randall-gateway",
+      "category": "LOCAL",
+      "date": "November 11, 2026",
+      "title": "Costa Mesa Infill Live-Work Projects Advance Near Randall Preserve Gateway",
+      "summary": "Planning pipelines in Westside Costa Mesa indicate that three residential ownership projects totaling 55 live-work units are moving forward along West 16th Street, Superior Avenue, and Pomona Avenue. Positioned adjacent to the Newport Beach municipal line, the infill townhomes will offer pedestrian connectivity to the anticipated West 17th Street gateway for the Randall Preserve. Supporters emphasize that the projects revitalize light industrial parcels while preserving walkable access to the regional coastal corridor.",
+      "source": "Coastal OC Development Watch",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "feed-cca-tower-74-cleanup-registration",
+      "category": "LOCAL",
+      "date": "November 16, 2026",
+      "title": "Coastal Corridor Alliance Organizes Santa Ana River Mouth Cleanups at Lifeguard Tower 74",
+      "summary": "The Coastal Corridor Alliance has opened volunteer registration for its monthly fourth-Saturday cleanup at Newport Beach Lifeguard Tower 74. The environmental initiative targets trash and marine debris accumulating along the Santa Ana River mouth and nearby coastal bluffs before waste enters sensitive tidal wetlands. The cleanup series resumes community stewardship along the shoreline following storm damage that impacted the mouth of the river earlier in the season.",
+      "source": "H2OC Stormwater Program",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "green-vision-coalition-conservation-priorities-2026",
+      "category": "LOCAL",
+      "date": "November 14, 2026",
+      "title": "Green Vision Coalition Identifies Regional Conservation and Habitat Restoration Priorities",
+      "summary": "Friends of Harbors, Beaches and Parks convened the Green Vision Coalition at the San Joaquin Marsh and Wildlife Sanctuary to review findings from the 2026 Green Vision Survey with regional conservation leaders. The report highlighted habitat restoration, biodiversity protection, wildlife science, and land acquisition as top priorities across Orange County. Participating groups emphasized cross-organizational coordination to safeguard and restore interconnected coastal open spaces and watershed corridors.",
+      "source": "California Native Plant Society - Orange County Chapter",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-november-2026-newsletter-fairview",
+      "category": "LOCAL",
+      "date": "November 05, 2026",
+      "title": "Coastal Corridor Alliance Releases November 2026 Newsletter and Master Plan Update",
+      "summary": "The Coastal Corridor Alliance published its November 2026 newsletter highlighting coordination between the Randall Preserve and the Fairview Park Master Plan. The update celebrates recent state funding milestones while detailing regional coastal conservation progress, seasonal bird monitoring efforts, and upcoming native plant restoration volunteer opportunities.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "smmc-prop-4-climate-grant-window",
+      "category": "FUNDING",
+      "date": "November 01, 2026",
+      "title": "State Opens Continuous Proposition 4 Climate Adaptation Grant Window for Randall Preserve",
+      "summary": "State conservation authorities and the Santa Monica Mountains Conservancy published grant application guidelines making continuous Proposition 4 funding available for the Randall Preserve. Allocated pursuant to Public Resources Code Section 94020, the funds specifically target projects that reduce climate vulnerability in neighboring communities and expand protected outdoor recreation and habitat adaptation.",
+      "source": "Santa Monica Mountains Conservancy",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "newport-spirit-run-upper-bay-eco-initiative-2026",
+      "category": "LOCAL",
+      "date": "October 18, 2026",
+      "title": "Newport Spirit Run Transitions to Upper Newport Bay with Strict Wetland Protection Standards",
+      "summary": "The 42nd Newport Spirit Run relocated from Fashion Island to Upper Newport Bay, staging the first major running event through the ecological estuary in more than two decades. In partnership with the Newport Bay Conservancy as a primary beneficiary, organizers implemented strict environmental guidelines that eliminated all single-use plastics and required reusable cups along the marshland course.",
+      "source": "Stu News Newport",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "upper-newport-bay-king-tides-shorebird-monitoring-2026",
+      "category": "LOCAL",
+      "date": "November 10, 2026",
+      "title": "Estuary Monitoring and Shorebird Surveys Prepared Ahead of November King Tides",
+      "summary": "Environmental monitors and community science volunteers are preparing documentation protocols for the upcoming winter King Tides cycle slated for November 24–26 across Upper Newport Bay. Sea & Sage Audubon announced accompanying shorebird surveys departing from the Big Canyon trail network to observe migratory species and record extreme high-water impacts along the restored estuary.",
+      "source": "California Coastal Commission",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cnps-civic-center-park-sculpture-poll-2026",
+      "category": "LOCAL",
+      "date": "November 14, 2026",
+      "title": "Civic Center Park Native Habitat Highlighted as Sculpture Exhibition Voting Opens",
+      "summary": "The City of Newport Beach opened an online community poll running through November 20, 2026, allowing residents to help select artwork for Phase XI of the Civic Center Park Sculpture Exhibition. In its monthly advocacy update, the California Native Plant Society emphasized the importance of balancing installations with the park's nine-acre living landscape, which features more than 40,000 native plants that support local bird and pollinator populations.",
+      "source": "California Native Plant Society",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "enc-development-appeal-call-to-action-2026",
+      "category": "LOCAL",
+      "date": "November 14, 2026",
+      "title": "Conservationists Mobilize Public Input Ahead of ENC Development Appeal Hearing",
+      "summary": "The California Native Plant Society and the Environmental Nature Center issued an urgent mobilization alert ahead of the Newport Beach City Council's November 17 appeal hearing regarding a proposed residential development at 1501 E. 16th Street. Advocates are petitioning council members to mandate significant design adjustments, citing threats from 44-foot structures and a 10-foot property buffer that could cast damaging shade over restored native flora and overlook children's outdoor classrooms.",
+      "source": "California Native Plant Society",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "sfgate-wetlands-coastal-flood-buffer-20261113",
+      "category": "LOCAL",
+      "date": "November 13, 2026",
+      "title": "Report Spotlights Randall Preserve Wetlands as Critical Buffer Against El Niño Coastal Flooding",
+      "summary": "An investigative report reveals that historical development has eliminated over 60 percent of Southern California's coastal wetland habitats, stripping communities of natural sponges as severe El Niño storms and king tides intensify. The piece highlights the 387-acre Randall Preserve and its Santa Ana River lowlands as an essential surviving coastal flood buffer. Planned wetland restoration and expansion efforts overseen by the Mountains Recreation and Conservation Authority will play a vital role in fortifying regional coastal resilience against sea level rise.",
+      "source": "SFGATE",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "reddit-wetlands-preservation-model-20261107",
+      "category": "SOCIAL",
+      "date": "November 07, 2026",
+      "title": "Community Discussion Cites Randall Preserve Acquisition as Model for Coastal Wetland Protection",
+      "summary": "In an online forum discussing regional coastal wetland conservation and ancestral land preservation, participants cited the successful acquisition of the Randall Preserve (formerly Banning Ranch) as a guiding precedent. Commenters highlighted how state conservation grants and public-private partnerships previously leveraged for the preserve demonstrate an effective pathway for protecting vulnerable coastal lands.",
+      "source": "Reddit (r/SouthBayLA)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "la-times-nmusd-wetlands-education-20261015",
+      "category": "LOCAL",
+      "date": "October 15, 2026",
+      "title": "NMUSD Renews Newport Bay Conservancy Contract for Wetland Ecology Education",
+      "summary": "The Newport-Mesa Unified School District has renewed its partnership contract with the Newport Bay Conservancy to continue supporting outdoor environmental science education. Under the Fostering Interest in Nature (FiiN) program, over 450 elementary students from Title I schools will participate in multi-day science camps focusing on coastal wetland conservation and marine ecology.",
+      "source": "Los Angeles Times",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "newport-civic-center-park-wetlands-opposition-2026",
+      "category": "LOCAL",
+      "date": "October 29, 2026",
+      "title": "Civic Center Park Wetland Concerns Raised Amid Newport Beach Facility Debate",
+      "summary": "Environmental conservation advocates and the Sierra Club have voiced strong opposition to proposals evaluating Newport Beach Civic Center Park as a potential location for a new municipal police facility. Opponents emphasize that the open space encompasses a designated riparian wetland habitat and natural drainage arroyo, cautioning that construction would require extensive environmental mitigation and disrupt subterranean drainage flowing toward the ocean.",
+      "source": "The Liberal OC",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "upper-newport-bay-habitat-restoration-volunteers-2026",
+      "category": "LOCAL",
+      "date": "November 07, 2026",
+      "title": "Volunteer Restoration Efforts Target Invasive Flora Across Upper Newport Bay Wetlands",
+      "summary": "The Newport Bay Conservancy and volunteer stewards are conducting hands-on ecological restoration work across Upper Newport Bay, including building oyster shell beds and removing invasive sea lavender. In nearby areas such as Big Canyon, regular stewardship workdays are focusing on weed abatement and native replanting to protect sensitive coastal wetland habitat within the regional corridor.",
+      "source": "Around Newport",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cdfw-back-bay-marine-life-inventory-2026",
+      "category": "OFFICIAL",
+      "date": "October 28, 2026",
+      "title": "CDFW Schedules November Marine Life Inventory at Back Bay Science Center",
+      "summary": "The California Department of Fish and Wildlife announced that its monthly Explore the Bay Marine Life Inventory will take place on November 21 at the Back Bay Science Center on Shellmaker Road in Newport Beach. The community science initiative engages participants in collecting, identifying, and measuring estuarine organisms before returning them to the wetlands, providing vital ongoing biodiversity tracking for the coastal ecosystem.",
+      "source": "California Department of Fish and Wildlife",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-opposes-prop-45-ceqa-exemptions",
+      "category": "LOCAL",
+      "date": "November 07, 2026",
+      "title": "Coastal Corridor Alliance Urges Rejection of Proposition 45 CEQA Exemptions",
+      "summary": "The Coastal Corridor Alliance has taken an official stance opposing California Proposition 45 on the November ballot, arguing that the initiative weakens critical protections provided by the California Environmental Quality Act (CEQA). The organization warned that eroding public input and environmental oversight threatens sensitive ecosystems and open spaces like the Randall Preserve.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "recreation-guide-talbert-randall-preserve-alternatives",
+      "category": "LOCAL",
+      "date": "November 08, 2026",
+      "title": "Trail Guides Outline Regional Alternatives During Randall Preserve Remediation",
+      "summary": "With the 387-acre Randall Preserve remaining fenced off while former oil operators complete brownfield bioremediation, recreation guides are directing outdoor enthusiasts toward adjacent areas like Talbert Regional Park. The updates emphasize that dog owners should utilize nearby municipal corridors, as leashed dogs will be permanently prohibited on Randall Preserve trails upon future phased opening to protect sensitive wildlife species.",
+      "source": "Kent Martin Group",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "fairview-park-miniature-trains-toy-drive-2026",
+      "category": "LOCAL",
+      "date": "November 06, 2026",
+      "title": "Free Miniature Train Rides Return to Fairview Park for Holiday Toy Drive",
+      "summary": "The Orange County Model Engineers announced the return of free public miniature train rides at Goathill Junction in Fairview Park on November 21 and 22, 2026. The 1.25-mile loop offers visitors panoramic views of the park's native open spaces and habitats while collecting toy donations in partnership with Costa Mesa Fire & Rescue.",
+      "source": "Patch Newport Beach",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "newport-beach-wildlife-art-showcase-kerckhoff-2026",
+      "category": "LOCAL",
+      "date": "November 05, 2026",
+      "title": "Community Wildlife Art Showcase Set for Kerckhoff Marine Laboratory",
+      "summary": "Wildlife Jewels announced a public wildlife and conservation showcase scheduled for November 7, 2026, at the historic Kerckhoff Marine Laboratory overlooking Newport Harbor. Supported by the City of Newport Beach Cultural Arts Grant Program, the event promotes coastal stewardship through collaborative community artworks depicting regional wildlife, marine ecosystems, and native pollinators.",
+      "source": "Visit Newport Beach",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "h2oc-fairview-restoration-nov-2026",
+      "category": "LOCAL",
+      "date": "November 04, 2026",
+      "title": "Registration Opens for November Native Habitat Restoration at Fairview Park",
+      "summary": "The Coastal Corridor Alliance and the City of Costa Mesa announced open registration for their upcoming November 21 community habitat restoration session at Fairview Park. Volunteers will support regional ecological continuity along the Randall Preserve corridor by removing invasive flora, caring for native species, and clearing trail debris.",
+      "source": "H2OC Stormwater Program",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cpg-fairview-randall-corridor-trail-2026",
+      "category": "LOCAL",
+      "date": "October 23, 2026",
+      "title": "Corridor Connectivity Plan Details Continuous Trail Linking Fairview Park to Coast",
+      "summary": "A regional land-use review outlines planned trail connectivity designed to link Costa Mesa's Fairview Park directly across the corridor down to Pacific Coast Highway. While guided public tours inside the Randall Preserve remain paused through mid-November for ongoing remediation, collaborative stewardship sessions in adjoining parcels are actively paving the way for the integrated regional trail network.",
+      "source": "Charlie Price Group",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "oc-dev-watch-randall-consolidation-2026",
+      "category": "OFFICIAL",
+      "date": "October 23, 2026",
+      "title": "Randall Preserve Oil Operations Consolidate onto 14-Acre Inholding",
+      "summary": "A municipal development monitoring report confirmed that oil infrastructure and ongoing decommissioning across the 387-acre Randall Preserve are being consolidated onto a designated 14-acre inholding. The report also highlighted that the primary public access and entry hub for the future preserve will be established at West 17th Street in Costa Mesa.",
+      "source": "Coastal OC Development Watch",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cca-october-2026-newsletter-release",
+      "category": "OFFICIAL",
+      "date": "October 22, 2026",
+      "title": "Coastal Corridor Alliance Releases October 2026 Randall Preserve Newsletter",
+      "summary": "The Coastal Corridor Alliance published its October 2026 newsletter celebrating milestone planning progress achieved in partnership with the Mountains Recreation and Conservation Authority (MRCA). The bilingual edition highlights the roadmap toward future passive public access and updates community members on site remediation and long-term stewardship plans. Conservation leaders emphasized the collaborative progress transitioning the property from initial visioning toward active restoration.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-storm-damage-cancellations-oct-2026",
+      "category": "LOCAL",
+      "date": "October 24, 2026",
+      "title": "Coastal Storm Damage Forces Cancellation of Santa Ana River Mouth Cleanups",
+      "summary": "The Coastal Corridor Alliance announced the cancellation of its fourth Saturday Beach and River Mouth Cleanup scheduled at Newport Beach Lifeguard Tower 74 due to coastal storm damage. Rain and severe storm impacts along the shoreline also prompted organizers to cancel scheduled habitat restoration workdays at nearby Fairview Park. The Alliance notified volunteers that field activities would resume once storm impacts along the river mouth corridor subside.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "cnps-enc-development-appeal-hearing-oct-2026",
+      "category": "LOCAL",
+      "date": "October 14, 2026",
+      "title": "Newport Beach City Council Schedules Appeal Hearing on Development Near Environmental Nature Center",
+      "summary": "The California Native Plant Society Orange County Chapter announced that the Newport Beach City Council will hold an appeal hearing on November 17, 2026, regarding a proposed residential development adjacent to the Environmental Nature Center. Local conservation advocates are actively rallying public comments to prevent habitat degradation and runoff issues adjacent to protected open spaces. The review forms part of ongoing regional conservation scrutiny across sensitive coastal parcels in Newport Beach.",
+      "source": "California Native Plant Society Orange County Chapter",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "gt_towhee_sighting_20261102",
+      "category": "LOCAL",
+      "date": "November 02, 2026",
+      "title": "Green-tailed Towhee Sighted at Randall Preserve",
+      "summary": "A Green-tailed Towhee was observed at the Randall Preserve on September 27, as reported in the November 2026 issue of Sea and Sage Audubon's 'Wandering Tattler' newsletter. This sighting highlights the continued presence of diverse avian species within the preserve's developing ecosystems.",
+      "source": "Wandering Tattler (Sea and Sage Audubon)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "ssa_mon_towers_20261102",
+      "category": "OFFICIAL",
+      "date": "November 02, 2026",
+      "title": "Sea & Sage Audubon Plans New Wildlife Monitoring Towers for Regional Coverage",
+      "summary": "Sea & Sage Audubon announced its intention to install two new wildlife monitoring towers to expand regional coverage and improve understanding of animal movements. This initiative, contingent on securing additional funding, aims to bolster conservation efforts across the coastal region, indirectly benefiting the Randall Preserve.",
+      "source": "Wandering Tattler (Sea and Sage Audubon)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "rpw-20261023-wb-groundwater",
+      "category": "OFFICIAL",
+      "date": "October 23, 2026",
+      "title": "Water Board Details Randall Preserve Groundwater Contamination Investigations and Cleanup Progress",
+      "summary": "The California Water Boards' October 23rd report revealed that additional investigations into the Alpha and Beta Aquifers were conducted in FY 2025-2026 to understand contamination spread, leading to the installation of new monitoring wells. This data will inform the next phase of cleanup, including a groundwater containment system. Furthermore, soil cleanup has been completed in 10 of the 27 identified areas of concern at the former oil field.",
+      "source": "California Water Boards",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "rpw-20261021-nb-kingtides",
+      "category": "LOCAL",
+      "date": "October 21, 2026",
+      "title": "Newport Beach Declares New Local Emergency Due to King Tides, Allocates $1.5M for Sand Relocation",
+      "summary": "Newport Beach has declared a second local emergency this month, citing upcoming king tides as the cause for concern following recent coastal flooding. The city has committed $1.5 million to fund the relocation of sand from the Santa Ana River to restore eroded beaches on its west end.",
+      "source": "LA Times",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "RP_Phased_Access_Tours_Oct23_2026",
+      "category": "OFFICIAL",
+      "date": "October 23, 2026",
+      "title": "Randall Preserve to Begin Phased Public Access with Small-Group Tours",
+      "summary": "The Randall Preserve is set to implement a phased public access program, initially offering monthly small-group tours limited to 10 people, followed by weekend tours. This careful approach aims to monitor and understand the human impact on the preserve's sensitive ecosystem as it gradually opens. The vision for public access primarily positions Fairview Park in Costa Mesa as the starting point for the preserve's trail system.",
+      "source": "Charlie Price Group",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "randall-preserve-visioning-funds-20261028-1",
+      "category": "FUNDING",
+      "date": "September 30, 2026",
+      "title": "Randall Preserve Planners Seek $300,000 for Final Visioning Work",
+      "summary": "Following the Mountains Recreation and Conservation Authority's adoption of management plans, planners for the Randall Preserve are actively seeking an additional $300,000 to finalize the site's visioning work. This funding aims to support ongoing conceptual planning efforts for the preserve's future development.",
+      "source": "Wisevoter",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "randall-preserve-tribal-plan-approved-20261028-2",
+      "category": "OFFICIAL",
+      "date": "October 23, 2026",
+      "title": "Tribal Access and Engagement Plan Approved for Randall Preserve",
+      "summary": "It has been reported that a dedicated tribal access and engagement plan for the Randall Preserve received approval earlier in 2026. This plan is an integral part of the preserve's comprehensive management strategy, focusing on cultural considerations and access for Native Peoples.",
+      "source": "Charlie Price Group",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-remediation-timeline-update-oct2026",
+      "category": "OFFICIAL",
+      "date": "October 15, 2026",
+      "title": "Randall Preserve Oil Remediation Now Expected to Conclude by 2027",
+      "summary": "Cleanup operations at the Randall Preserve, formerly known as Banning Ranch, are now projected to be completed by 2027. This update indicates a revised timeline for the remediation of oil infrastructure on the 387-acre coastal site, which began in 2022.",
+      "source": "Hoodline",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "rp-gw-cleanup-oct23-2026",
+      "category": "OFFICIAL",
+      "date": "October 23, 2026",
+      "title": "State Water Board Reports Progress on Randall Preserve Groundwater Contamination and Soil Cleanup",
+      "summary": "An Executive Officer's Report from the California State Water Resources Control Board on October 23, 2026, detailed the ongoing environmental remediation efforts at Randall Preserve. During fiscal year 2025-2026, additional investigations of the Alpha and Beta Aquifers were completed to assess contamination spread, leading to the installation of new monitoring wells. This data will inform the next phase of cleanup, including a groundwater containment system, and soil cleanup for oil production-related contamination has been completed in 10 of the 27 identified areas of concern. The report also indicated that the SCP case closure is tentatively scheduled for September 2027, with potential for postponement if significant updates do not emerge.",
+      "source": "California State Water Resources Control Board",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "rp-public-access-corridor-plan-oct23-2026",
+      "category": "LOCAL",
+      "date": "October 23, 2026",
+      "title": "Detailed Phased Public Access and Integrated Corridor Plan Revealed for Randall Preserve",
+      "summary": "New details have emerged regarding Randall Preserve's phased public access, with plans for initial monthly small-group tours, followed by weekend tours, and the development of a one-mile hiking loop. The preserve aims to connect with Sunset Ridge Park and Talbert Nature Preserve, forming a larger open space corridor, with an estimated connection cost of $350,000, for which fundraising is underway. Fairview Park is highlighted as a current anchor with its extensive trail network, and each of the four properties within the corridor is managed by a different agency.",
+      "source": "Charlie Price Group",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-oil-remediation-target-oct-6-2026",
+      "category": "OFFICIAL",
+      "date": "October 06, 2026",
+      "title": "Randall Preserve Oil Remediation Expected by Late 2025",
+      "summary": "The Mountains Recreation and Conservation Authority (MRCA) has announced that oil remediation at the Randall Preserve is projected to conclude by late 2025. This critical cleanup phase, along with subsequent planning processes, is a prerequisite for the land to become available for managed public use. The MRCA currently holds the title to the 387-acre preserve, formerly known as Banning Ranch.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "coastal-corridor-alliance-new-mission-vision-oct-6-2026",
+      "category": "OFFICIAL",
+      "date": "October 06, 2026",
+      "title": "Coastal Corridor Alliance Unveils Updated Mission and Vision",
+      "summary": "The Coastal Corridor Alliance (CCA) has adopted a revised mission focused on protecting biodiversity, fostering community stewardship, and advocating for appropriate human access at the Randall Preserve and Santa Ana River Coastal Corridor. Their updated vision emphasizes inspiring, educating, and connecting communities through inclusive partnerships, habitat restoration, climate resiliency, and advancing compatible and equitable human uses. This strategic update outlines the organization's refined focus within the region.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "randall-preserve-restoration-stakeholder-forum-sept-29-2026",
+      "category": "OFFICIAL",
+      "date": "September 29, 2026",
+      "title": "Public Stakeholder Forum Held for Randall Preserve Restoration Project",
+      "summary": "A public meeting for the Randall Preserve Restoration Project's Stakeholder Forum was announced for October 8, 2026. The virtual forum invited interested members of the public to provide input on upcoming plans, construction updates, wildlife and science matters, and permitting for the preserve. This initiative aimed to foster community engagement in the ongoing restoration and planning efforts.",
+      "source": "Randall Preserve Newsletter",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-wetland-testing-oct-14-2026",
+      "category": "OFFICIAL",
+      "date": "October 14, 2026",
+      "title": "Randall Preserve Planners Initiate Wetland Testing for First Restoration Phase",
+      "summary": "Planners for the Randall Preserve have begun testing the wetlands as a part of the initial construction phase. This phase is designed to restore critical habitat and create spaces where the public can learn about and engage with the preserve.",
+      "source": "SoCal Reporters",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cal-water-boards-scp-closure-comment-period-oct-15-2026",
+      "category": "OFFICIAL",
+      "date": "October 15, 2026",
+      "title": "California Water Boards Initiate Public Comment Period for Randall Preserve SCP Case Closure",
+      "summary": "The California Water Boards have begun a 30-day public comment period for the proposed closure of Superfund Cleanup Program (SCP) cases, including one relevant to the Former LA Times site within the Randall Preserve. Once the SCP case is closed, the Mountains Recreation and Conservation Authority (MRCA) plans to move forward with restoring the preserve and opening it for public use, while 14 acres will continue to operate for oil and gas production.",
+      "source": "California Water Boards",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "rp-trails-link-parks-oct15-2026",
+      "category": "LOCAL",
+      "date": "October 15, 2026",
+      "title": "Randall Preserve Explores Unified Trail System with Neighboring Parks",
+      "summary": "Current plans for the Randall Preserve include an ambitious vision to create a unified visitor experience by linking it with the adjacent Sunset Ridge Park and Talbert Nature Preserve through a single trail system. This proposed connection, estimated to cost $350,000, would complement the preserve's planned five miles of trails, which will feature an initial one-mile hiking loop. The integrated trail network aims to enhance public access and recreation across approximately 1,000 acres of open space.",
+      "source": "Hoodline",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cnps-plant-sale-oct14-2026",
+      "category": "LOCAL",
+      "date": "October 14, 2026",
+      "title": "Environmental Nature Center to Host Fall Native Plant Sale and Membership Day",
+      "summary": "The California Native Plant Society Orange County Chapter (CNPS) and the Environmental Nature Center (ENC) are collaborating to host a Fall CNPS Membership Day & Plant Sale at the ENC in Newport Beach. The event, scheduled for October 24, 2026, will feature a diverse selection of California native plants suitable for various garden sizes. This initiative aims to encourage community engagement in native plant conservation, with the plant sale being open to both members and the general public.",
+      "source": "California Native Plant Society",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cca-2m-public-access-funding-oct-15-2026",
+      "category": "FUNDING",
+      "date": "October 15, 2026",
+      "title": "$2M State Grant to Advance Phased Public Access Efforts at Randall Preserve",
+      "summary": "The Coastal Corridor Alliance announced that the $2 million state grant, recently presented to the Randall Preserve, is specifically earmarked to advance phased public access efforts. This funding will support the development and implementation of plans to facilitate public access to the preserve.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "occ-protect-preserve-recap-sept-25-2026",
+      "category": "LOCAL",
+      "date": "September 25, 2026",
+      "title": "'Protect & Preserve' Event Explores Randall Preserve's History and Future",
+      "summary": "The 'Protect & Preserve: A Look Inside the Randall Preserve' event successfully brought attendees to experience the coastal bluff and wetlands firsthand. Participants gained insights into the nearly three-decade effort to protect this natural landscape, learning about its preservation history, restoration plans, and future public access initiatives.",
+      "source": "Protect & Preserve Event Organizers",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-oil-cleanup-oct-18-2026",
+      "category": "OFFICIAL",
+      "date": "October 18, 2026",
+      "title": "Oil Operators Actively Removing Infrastructure and Decontaminating Randall Preserve",
+      "summary": "Former oil operators are currently engaged in removing infrastructure and decontaminating soil at the Randall Preserve. This crucial ongoing activity is part of the larger restoration efforts, which also include revising the property management plan and preparing for phased public access.",
+      "source": "Randall Preserve Official Website",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "rp-phase1-details-oct15-2026",
+      "category": "OFFICIAL",
+      "date": "October 15, 2026",
+      "title": "Randall Preserve's Five-Year First Phase to Include Wetlands, Visitor Center, and Trails",
+      "summary": "The initial five-year phase of restoration at the 387-acre Randall Preserve, supported by a $2 million state grant, will focus on wetlands restoration, constructing a new visitor center, and developing walking paths. Cleanup is expected to conclude by 2027, with public access anticipated to launch in approximately 18 months, or by 2028.",
+      "source": "Hoodline",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cc-banningranch-historic-sept27-2026",
+      "category": "OFFICIAL",
+      "date": "September 27, 2026",
+      "title": "Coastal Commission's 2016 Rejection of Banning Ranch Development Paved Way for Randall Preserve",
+      "summary": "Marking its 50th anniversary, the California Coastal Commission is highlighted for its critical 2016 decision to reject a large commercial development proposal on Newport Banning Ranch due to potential harm to wetlands and endangered species. The Commission's subsequent successful litigation ultimately led to the Trust for Public Lands acquiring the property in 2022 for permanent protection, establishing it as the Randall Preserve.",
+      "source": "ArcGIS StoryMaps",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-phase1-restoration-begins-oct2026",
+      "category": "OFFICIAL",
+      "date": "October 15, 2026",
+      "title": "Randall Preserve Kicks Off Five-Year First Phase of Restoration with $2M State Grant",
+      "summary": "The Randall Preserve has officially commenced its first phase of construction, testing, and cleanup, a project estimated to take approximately five years to complete. This initial phase, which includes wetlands restoration, the development of a visitor center, and walking paths, is being supported by a $2 million Proposition 4 grant. Assemblywoman Cottie Petrie-Norris presented the grant, highlighting the transformation of the former oil field into a protected coastal haven.",
+      "source": "Hoodline, Daily Pilot, LA Times, Supervisor Foley's Office",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-community-open-house-oct2026",
+      "category": "LOCAL",
+      "date": "October 14, 2026",
+      "title": "Randall Preserve Hosts Community Open House Showcasing Progress and Future Plans",
+      "summary": "A community open house was held in Costa Mesa this month, attracting approximately two dozen attendees interested in the progress made at the Randall Preserve. Participants reviewed current developments and examined proposals for future trails and entrances. This event signifies ongoing public engagement as planning for the preserve's accessibility continues.",
+      "source": "Facebook (The Nature Conservancy)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "20261001-randall-preserve-access-rules",
+      "category": "LOCAL",
+      "date": "October 01, 2026",
+      "title": "Randall Preserve to Implement Dog and Bike Restrictions on Trails",
+      "summary": "Management plans for Randall Preserve indicate that public access will include specific restrictions, such as prohibiting dogs and bikes on the trails. Additionally, the 26 miles of dirt roads will be reduced to 5 miles of designated trails, with approximately 100 parking spaces near 17th Street.",
+      "source": "Southern Orange County News",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "20260929-randall-preserve-sept-newsletter",
+      "category": "OFFICIAL",
+      "date": "September 29, 2026",
+      "title": "September 2026 Randall Preserve Newsletter Released",
+      "summary": "The Randall Preserve announced the release of its September 2026 newsletter via Instagram. The edition includes updates on upcoming plans for the preserve, a new Story Map feature, and a commemoration of the 10-year anniversary of the Coastal Commission Decision regarding the site.",
+      "source": "Randall Preserve (Instagram)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "20261012-cca-new-organizer",
+      "category": "LOCAL",
+      "date": "October 12, 2026",
+      "title": "Coastal Corridor Alliance Welcomes New Senior Community Organizer",
+      "summary": "Sergio Téllez has joined the Coastal Corridor Alliance (CCA) as a Senior Community Organizer. In this role, Téllez will focus on defending natural lands and empowering local communities to collaborate against harmful development, emphasizing grassroots efforts in conservation.",
+      "source": "Save Newport Nature",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-trail-features-oct08",
+      "category": "LOCAL",
+      "date": "October 08, 2026",
+      "title": "Randall Preserve Trails Praised for Accessibility and Amenities",
+      "summary": "Recent tours of the Randall Preserve have highlighted its meticulously maintained and accessible trails, which were reportedly voted #1 in the nation last year. The preserve features amenities such as water fill stations, shaded rest areas, paved paths suitable for strollers, bathrooms, viewing windows for bogs, off-grid campsites, a stunning viewing deck, kids' play areas, picnic tables, and fishing ponds. These details offer a comprehensive look at the planned public access features.",
+      "source": "Facebook (Cornerstone Communications)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "coastal-act-50th-anniversary-oct10",
+      "category": "OFFICIAL",
+      "date": "October 10, 2026",
+      "title": "California Celebrates 50th Anniversary of Coastal Act",
+      "summary": "California marked the 50th anniversary of the landmark California Coastal Act, a visionary law instrumental in preserving vast coastal landscapes, including the former Newport Banning Ranch, now Randall Preserve. A celebration event was held on October 10th to honor the grassroots movement that led to its passage and its ongoing impact on coastal resource protection and the state's coastal economy.",
+      "source": "Facebook (Heal the Bay, California Coastal Commission, etc.)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "green-heron-sighting-sept25",
+      "category": "SOCIAL",
+      "date": "September 25, 2026",
+      "title": "Green Heron Sighted Hunting at Randall Preserve",
+      "summary": "A recent social media post shared photographic evidence of a Green Heron successfully hunting a fish within the Randall Preserve. This sighting provides a tangible example of the preserve's active ecosystems and its role as a vital habitat for local wildlife.",
+      "source": "Facebook (Coastal Corridor Alliance)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "rp-funding-prop4-oct9-2026",
+      "category": "FUNDING",
+      "date": "October 09, 2026",
+      "title": "State Allocates Additional $2M for Randall Preserve Stewardship",
+      "summary": "Assemblywoman Cottie Petrie-Norris announced an additional $2 million in state funding for the Randall Preserve, secured through Prop. 4. These funds are designated for the preserve's stewardship and public access initiatives, a commitment also acknowledged by OC Supervisor Katrina Foley.",
+      "source": "Instagram/Facebook (Assemblywoman Cottie Petrie-Norris, OC Supervisor Katrina Foley)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "occ-funding-endangered-species-oct8-2026",
+      "category": "FUNDING",
+      "date": "October 08, 2026",
+      "title": "OCCF Contributes $200K to Randall Preserve for Endangered Species",
+      "summary": "Following a tour of Randall Preserve led by the Coastal Corridor Alliance, Orange County Community Foundation CEO Shelley Hoss announced a $200,000 contribution to an endowment fund dedicated to preserving endangered species on the site. The preserve is home to an estimated 45 rare or endangered species and 61 vernal pools, with initial public access expected by 2028.",
+      "source": "Facebook (Cornerstone Communications, OCREGISTER.COM link)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "rp-access-restrictions-trails-oct1-2026",
+      "category": "OFFICIAL",
+      "date": "October 01, 2026",
+      "title": "Randall Preserve to Open with Restricted Access, Reduced Trails",
+      "summary": "According to recent reports, Randall Preserve's extensive 26 miles of dirt roads will be significantly reduced to 5 miles of public trails. Initial public access, projected for 2028, will be limited to 10-person guided tours, and both dogs and bicycles will be prohibited.",
+      "source": "南橙县新闻 (South Orange County News)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "RPW-20261010-01",
+      "category": "LOCAL",
+      "date": "October 10, 2026",
+      "title": "Newport Beach Declares Emergency Amid Severe Coastal Flooding from Tropical Storm Rachel",
+      "summary": "Newport Beach declared a local emergency on October 9, 2026, as severe coastal flooding inundated streets on the Balboa Peninsula. High surf, elevated tides, and Tropical Storm Rachel caused significant damage, with flood warnings and advisories extending through October 13, impacting roads and some beachfront properties.",
+      "source": "KESQ and LA Times",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "RPW-20261011-02",
+      "category": "OFFICIAL",
+      "date": "October 11, 2026",
+      "title": "Final Randall Preserve Management Plans Now Publicly Available Online",
+      "summary": "The final versions of the Randall Preserve's Resource Management Plan (RMP), Coastal Resilience Strategy (CRS), Public Access Plan (PAP), Recreation Impact Analysis (RIA), and Tribal Access and Engagement Plan (TAEP) have been published and are now available for public review. These comprehensive plans outline the future stewardship, public access, and ecological resilience of the preserve.",
+      "source": "RandallPreserve.org",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "RPW-20261007-03",
+      "category": "LOCAL",
+      "date": "October 07, 2026",
+      "title": "Coastal Corridor Alliance Hosts Donor Tour of Randall Preserve with OCCF",
+      "summary": "The Coastal Corridor Alliance recently partnered with the Orange County Community Foundation to conduct a private tour for a select group of donors at the Randall Preserve. This engagement highlights ongoing efforts to involve stakeholders and secure funding for the preserve's development and conservation initiatives.",
+      "source": "Coastal Corridor Alliance (Instagram)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "fidelity-coastal-cleanup-oct7-2026",
+      "category": "LOCAL",
+      "date": "October 07, 2026",
+      "title": "Fidelity Associates Volunteer for Annual Coastal Cleanup Day",
+      "summary": "Fidelity associates from Irvine and Newport Beach participated in the annual Coastal Cleanup Day at Back Bay. Their efforts focused on removing litter, protecting local wildlife, and preserving Southern California's natural environments. The event also provided an opportunity for employees to connect while engaging in community service.",
+      "source": "Facebook (Fidelity)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "jebsmithnews-randall-preserve-feedback-oct6-2026",
+      "category": "SOCIAL",
+      "date": "October 06, 2026",
+      "title": "Local News Outlet Solicits Public Input on Randall Preserve Features",
+      "summary": "JebSmithNews, a local news outlet, issued a call on social media for community members to provide feedback regarding the Randall Preserve. The request specifically invited input on desired features for the preserve, such as trails, wildlife restoration, and public access. This initiative aims to incorporate community perspectives into the future development of the preserve.",
+      "source": "Facebook (JebSmithNews)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "randall-preserve-website-launch-sept-11-2026",
+      "category": "OFFICIAL",
+      "date": "September 11, 2026",
+      "title": "Dedicated Website RandallPreserve.org Launched for Public Information",
+      "summary": "The Coastal Corridor Alliance has announced the launch of RandallPreserve.org, a dedicated website offering comprehensive information on the newly established Randall Preserve. The site details the recently approved Resource Management Plan, Public Access Plan, Coastal Resilience Strategy, and Recreation Impact Analysis. This online resource will serve as a central hub for community engagement and updates.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "20261007-001",
+      "category": "LOCAL",
+      "date": "October 01, 2026",
+      "title": "Randall Preserve to Feature 5 Miles of Trails and 100 Parking Spaces for Public Access",
+      "summary": "Management of the 387-acre Randall Preserve recently stated that the 26 miles of existing dirt roads will be converted into 5 miles of public trails. Additionally, approximately 100 parking spaces are planned near 17th Street to facilitate public access. Public entry will initially be limited to small guided groups of no more than 10 people, with restrictions on dogs and bikes.",
+      "source": "南橙县新闻",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "e4a7c1b5-6f8d-4a12-8e0c-9f1b2d3a4c5e",
+      "category": "FUNDING",
+      "date": "October 06, 2026",
+      "title": "Coastal Corridor Alliance Approves $2.4M Fundraising for Randall Preserve Projects",
+      "summary": "The Coastal Corridor Alliance (CCA) Board of Directors has recently approved plans for a $2.4 million fundraising campaign. These funds are earmarked for various projects at the Frank and Joan Randall Preserve, including developing a unified visitor experience, planning for habitat restoration, creating a long-term vision plan, and establishing an interpretive center.",
+      "source": "Stu News Newport",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "f8b9a0c1-2d3e-4f5a-6b7c-8d9e0f1a2b3c",
+      "category": "OFFICIAL",
+      "date": "October 06, 2026",
+      "title": "Randall Preserve Anticipates Initial Public Access by Early 2027",
+      "summary": "Official information from the Randall Preserve indicates that an initial phase of public access is anticipated to be available no sooner than 2027. This update provides a slightly earlier target for public entry compared to previous projections of a partial public opening by 2028, aligning with the preserve's transformation into a nature park for passive recreation.",
+      "source": "Randall Preserve (Official Website/FAQ)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+      "category": "LOCAL",
+      "date": "October 06, 2026",
+      "title": "Conservation Groups Continue Advocacy for Purchase of NMUSD Parcel Adjacent to Randall Preserve",
+      "summary": "The Mountains Recreation and Conservation Authority (MRCA) and the Randall Preserve are actively urging the Newport Mesa Unified School District (NMUSD) to sell or lease an 11.36-acre parcel adjacent to the preserve for permanent open-space protection. This ongoing advocacy aims to prevent development on the land, citing its irreplaceable coastal habitat and presence of sensitive species, to ensure the integrity of the preserve and public access to natural coastal space.",
+      "source": "Los Cerritos Wetlands Land Trust",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "occf-event-10-01-2026",
+      "category": "LOCAL",
+      "date": "October 01, 2026",
+      "title": "OCCF Event Highlights Over 40 Acres Restored at Randall Preserve",
+      "summary": "The Orange County Community Foundation (OCCF) hosted its 'Protect & Preserve: A Look Inside the Randall Preserve' event on October 1, 2026, bringing together community leaders and environmental advocates. During the tour, it was highlighted that more than 40 acres of the 387.6-acre Randall Preserve have already been restored or are currently in the process of restoration, marking significant progress in its conservation. The event showcased ambitious plans to further restore the land, protect critical habitats, and connect the coastal corridor with surrounding parks and trails.",
+      "source": "Orange County Community Foundation",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-opening-10-01-2026",
+      "category": "OFFICIAL",
+      "date": "October 01, 2026",
+      "title": "Randall Preserve Anticipates Partial Public Opening by 2028 with Access Restrictions",
+      "summary": "The Randall Preserve, previously known as Banning Ranch, is expected to open to the public as early as 2028, with initial access limited to small guided tours of no more than 10 people. Management plans indicate that the existing 26 miles of dirt roads will be consolidated into 5 miles of designated trails, and public entry will prohibit dogs and cycling. Approximately 100 parking spaces are planned for installation near 17th Street.",
+      "source": "南橙县新闻 (Southern Orange County News)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cca-corridorwatch-program-sep-2026",
+      "category": "OFFICIAL",
+      "date": "September 11, 2026",
+      "title": "Coastal Corridor Alliance to Launch CorridorWatch Volunteer Program",
+      "summary": "The Coastal Corridor Alliance (CCA) plans to design and implement a CorridorWatch Program in 2026-27. This initiative aims to establish a trained volunteer corps dedicated to monitoring, protecting, and stewarding sensitive coastal habitats, while also engaging with park visitors in public spaces. The program seeks to foster community trust and cross-cultural relationships through recurring collaboration, serving as visible park docents and habitat guardians.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-audubon-bird-monitoring-sep-2026",
+      "category": "OFFICIAL",
+      "date": "September 11, 2026",
+      "title": "Coastal Corridor Alliance Partners with Audubon Society for Monthly Bird Monitoring",
+      "summary": "The Coastal Corridor Alliance, in partnership with the Sea and Sage Audubon Society, is conducting monthly bird monitoring activities at the Randall Preserve. These ongoing efforts have identified over 160 bird species utilizing the site, providing valuable data to track changes in bird populations over time.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "costa-mesa-bike-ride-sep-2026",
+      "category": "LOCAL",
+      "date": "September 13, 2026",
+      "title": "Community Bike Ride Celebrates 'Save Banning Ranch' Anniversary and Randall Preserve Plans",
+      "summary": "The City of Costa Mesa is hosting a community bike ride on September 13, 2026, to commemorate the 10-year anniversary of the 'Save Banning Ranch' decision. Participants will engage in an easy-paced 6-mile bike ride around the former Banning Ranch, now the Randall Preserve/Genga, to learn about its latest plans and share memories of the conservation efforts.",
+      "source": "City of Costa Mesa",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "mrca-management-plans-adopted-sep-2026",
+      "category": "OFFICIAL",
+      "date": "September 10, 2026",
+      "title": "MRCA Governing Board Formally Adopts Comprehensive Randall Preserve Management Plans",
+      "summary": "The Mountains Recreation and Conservation Authority (MRCA) Governing Board has formally adopted the complete Randall Preserve Property Management Plan package. This milestone, achieved after more than two years of collaborative planning, includes the Resource Management Plan, Public Access Plan, Coastal Resilience Strategy, and Recreation Impact Analysis, which together will guide habitat restoration, public access, recreation, and long-term stewardship of the 387-acre preserve. The Public Access Plan outlines more than five miles of trails planned on the Preserve.",
+      "source": "California Native Plant Society (CNPS Chapters) / Orange County Conservation & Advocacy Update, Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-wetland-vernal-pool-grant-sep-2026",
+      "category": "FUNDING",
+      "date": "September 11, 2026",
+      "title": "Coastal Corridor Alliance Secures Grant for Wetland and Vernal Pool Studies",
+      "summary": "The Coastal Corridor Alliance has received a grant from the State Coastal Conservancy in 2026 to fund studies on restoring tidal wetlands and analyzing vernal pools within the Randall Preserve. This initiative involves hiring Moffatt & Nichol to explore restoration alternatives and assess vernal pools for the federally listed San Diego Fairy Shrimp, particularly with the anticipated 2026-27 El Niño season.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "tpl-banning-ranch-escrow-close-sep-2026",
+      "category": "OFFICIAL",
+      "date": "September 05, 2026",
+      "title": "Trust for Public Land Closes Escrow on Banning Ranch, Securing Randall Preserve as Public Park",
+      "summary": "The Trust for Public Land has successfully closed escrow on the Banning Ranch property, now officially known as the Frank and Joan Randall Preserve. This milestone, achieved after two decades of dedicated preservation efforts, permanently protects 387 acres of coastal Orange County land and designates it as a public park to be managed by the Mountains Recreation & Conservation Authority (MRCA).",
+      "source": "Cottie Petrie-Norris Official Website",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-shorebird-challenges-sep-2026",
+      "category": "OFFICIAL",
+      "date": "September 03, 2026",
+      "title": "Coastal Corridor Alliance Highlights Shorebird Protection Challenges in Newport Beach",
+      "summary": "The Coastal Corridor Alliance has published an article detailing the challenges faced by shorebirds like the threatened Western Snowy Plover and federally endangered California Least Tern in the Coastal Corridor. The article specifically notes the impact of dog presence on nesting sites, contrasting Huntington State Beach's 'No Dogs' policy with Newport Beach's allowance of dogs during certain hours, which contributes to habitat loss and reduced nesting for these sensitive species.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "randall-preserve-doc-funding-details-aug-2026",
+      "category": "FUNDING",
+      "date": "August 26, 2026",
+      "title": "Documentary Highlights Significant Funding for Randall Preserve Acquisition and Environmental Mitigation",
+      "summary": "A new documentary, 'Protect & Preserve: Orange County's Unique Ecosystems,' has brought to light the substantial financial investment that facilitated the creation of the Frank and Joan Randall Preserve. This included a $97 million acquisition and a comprehensive $243.5 million environmental mitigation program, effectively transforming a former oil field into protected public land.",
+      "source": "KLCS-PBS / Orange County Community Foundation",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-wetland-study-kickoff-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 12, 2026",
+      "title": "Wetland Restoration Feasibility Study Kicked Off for Randall Preserve",
+      "summary": "The Mountains Recreation and Conservation Authority (MRCA) and Coastal Corridor Alliance announced the official kick-off of a Wetland Restoration Feasibility Study for the Randall Preserve. This study aims to explore opportunities for creating new coastal wetlands in areas that have been historically diked, identifying possibilities and constraints for future restoration efforts.",
+      "source": "Randall Preserve Press Release / Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "occf-randall-preserve-event-sep-2026",
+      "category": "LOCAL",
+      "date": "September 25, 2026",
+      "title": "OCCF to Host 'Protect & Preserve: A Look Inside the Randall Preserve' Event",
+      "summary": "The Orange County Community Foundation (OCCF) is scheduled to host an event titled 'Protect & Preserve: A Look Inside the Randall Preserve' on September 25, 2026. This event, which aims to provide insights into the preserve, will run from 9:00 AM to 2:00 PM.",
+      "source": "Orange County Community Foundation",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-encampment-cleared-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 07, 2026",
+      "title": "Encampment Cleared at Randall Preserve",
+      "summary": "On August 7, 2026, an encampment at the Frank and Joan Randall Preserve, formerly Banning Ranch, was cleared through a multi-agency effort. Agencies involved included the Newport Beach City crew, USACE cleanup crews and Park Rangers, Newport Beach Police Department, Orange County Sheriff's Department, CMPD Park Rangers, and outreach workers. Eviction notices were reportedly posted prior to the cleanup, with approximately three individuals contacted during the operation.",
+      "source": "Facebook (Local Law Enforcement/Community Post)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "federal-coastal-program-review-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 19, 2026",
+      "title": "Federal Government Initiates Review of California's Coastal Management Program",
+      "summary": "The federal government has initiated a review of California's Coastal Management Program, with concerns raised by organizations like the Coastal Corridor Alliance that the goal is decertification, potentially threatening the state's coastal protection efforts. The California Coastal Commission, currently celebrating 50 years of the Coastal Act, emphasized its success in preserving areas such as Newport Banning Ranch and its contribution to a significant coastal economy. Public input is being sought to support California's coastal laws.",
+      "source": "Coastal Corridor Alliance (Facebook), California Coastal Commission (Facebook)",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "occf-warne-fund-randall-preserve-aug-2026",
+      "category": "FUNDING",
+      "date": "August 30, 2026",
+      "title": "Orange County Community Foundation's Warne Fund Supports Randall Preserve Conservation",
+      "summary": "The Orange County Community Foundation (OCCF) Warne Family Endowment Fund has significantly contributed to the Randall Preserve's conservation, providing $165,000 over five years for advocacy and mobilizing over $135 million in additional funding. This support has been crucial for protecting endangered species within the preserve, formerly known as Banning Ranch.",
+      "source": "Orange County Community Foundation",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-planning-docs-draft-final-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 29, 2026",
+      "title": "Randall Preserve Planning Documents Reach Draft Final Stage",
+      "summary": "Several key planning documents for the Randall Preserve, including the Resource Management Plan, Coastal Resilience Strategy, Public Access Plan, Recreation Impact Analysis, and the adopted Tribal Access and Engagement Plan, have advanced to their 'Draft Final' stage. This indicates significant progress in outlining the future restoration, protection, and low-impact public access for the preserve. Melanie Schlotterbeck, Stewardship Consultant for the Coastal Corridor Alliance, is noted for her role in advancing these crucial documents.",
+      "source": "Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "coastal-commission-banning-ranch-sep-2026",
+      "category": "OFFICIAL",
+      "date": "August 30, 2026",
+      "title": "Coastal Commission to Consider Reduced Banning Ranch Development Amidst Land Trust Concerns",
+      "summary": "The Coastal Commission is scheduled to meet on September 7th to review a development proposal for Banning Ranch, with staff recommending a reduction from approximately 50 acres to 20 acres, and a decrease in dwelling units from 900 to around 500. This meeting will also address ongoing concerns regarding the Newport Banning Land Trust's board, which critics allege lacks conservation expertise and has ties to real estate developers.",
+      "source": "Facebook (Newport Beach transformations)",
+      "sentiment": "MIXED"
+    },
+    {
+      "id": "randall-preserve-pbs-doc-aug-2026",
+      "category": "LOCAL",
+      "date": "August 31, 2026",
+      "title": "Randall Preserve Featured in New PBS Documentary on Orange County Ecosystems",
+      "summary": "The Frank and Joan Randall Preserve was spotlighted in the new episode of 'The Power of Community' titled 'Protect & Preserve: Orange County's Unique Ecosystems,' which premiered on Monday, August 31, 2026, at 5 p.m. on KLCS/PBS. The documentary, sponsored by the Orange County Community Foundation, highlights the preserve's vital role in wetland restoration, its importance as a habitat for endangered wildlife, and its provision of natural open space for the community, showcasing the transformation of a former oil field into protected land.",
+      "source": "KLCS/PBS, Orange County Community Foundation (via Facebook), Coastal Corridor Alliance",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "nmusd-ebike-ban-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 11, 2026",
+      "title": "NMUSD Implements E-Bike Ban for K-8 Students Starting 2026-2027 School Year",
+      "summary": "The Newport-Mesa Unified School District (NMUSD) has officially approved a policy banning e-bikes for all students in kindergarten through 8th grade, effective for the 2026-2027 school year. This decision follows growing safety concerns and discussions regarding student transportation to school.",
+      "source": "Facebook (Jeb Smith / KTLA)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "hb-airshow-randall-preserve-impact-aug-2026",
+      "category": "LOCAL",
+      "date": "August 04, 2026",
+      "title": "Huntington Beach Airshow Permit Lacks Altitude Restrictions Over Randall Preserve",
+      "summary": "Concerns have been raised that the California Coastal Commission's Coastal Development Permit for the Huntington Beach Airshow, approved in August 2025, does not include altitude restrictions for aircraft flying over the Frank and Joan Randall Preserve. This omission differs from protections for other ecological reserves and highlights potential impacts on the preserve's wildlife and air quality.",
+      "source": "Facebook",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "mrca-randall-preserve-remediation-visit-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 26, 2026",
+      "title": "MRCA Conducts Site Visit to Randall Preserve for Remediation Review",
+      "summary": "The Mountains Recreation and Conservation Authority's Park Development and Watershed Planning team recently visited the Randall Preserve to review the ongoing remediation efforts being conducted by the former owners, as part of assessing future improvements for the preserve.",
+      "source": "Facebook (MRCA)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "cca-mrca-fire-prevention-outreach-aug-2026",
+      "category": "LOCAL",
+      "date": "August 27, 2026",
+      "title": "Coastal Corridor Alliance and MRCA Engage in Outreach and Fire Prevention Efforts",
+      "summary": "The Coastal Corridor Alliance and the Mountains Recreation and Conservation Authority are reportedly conducting significant outreach efforts and collaborating with the City and County of Newport Beach on fire prevention initiatives during the ongoing land remediation at the Randall Preserve.",
+      "source": "Facebook",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "nmusd-parcel-negotiations-stormwater-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 06, 2026",
+      "title": "NMUSD Parcel Negotiations Continue, Stormwater Concerns Raised for Randall Preserve",
+      "summary": "Negotiations persist for an 11-acre Newport-Mesa Unified School District parcel bordering the Randall Preserve, with a developer proposing housing units amidst calls for its preservation as open space. Additionally, the Coastal Corridor Alliance and MRCA have expressed concerns regarding the City's potential discharge of untreated storm drain water onto the Randall Preserve as part of a separate Fairview Developmental Center plan.",
+      "source": "OC Register / Facebook (Coastal Corridor Alliance)",
+      "sentiment": "MIXED"
+    },
+    {
+      "id": "nmusd-parcel-public-process-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 19, 2026",
+      "title": "NMUSD Parcel Public Review Period Concludes, Nears Final Process",
+      "summary": "Following a 30-day public review period, the Newport-Mesa Unified School District (NMUSD) parcel adjacent to the Randall Preserve is now moving towards a final public process as mandated by the County. This next phase will determine the future of the 11-acre site, which has been subject to competing proposals for development versus preservation as open space.",
+      "source": "OC Register (via Facebook)",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "nbcc-16th-st-entrance-aug-2026",
+      "category": "LOCAL",
+      "date": "August 21, 2026",
+      "title": "Newport Beach City Council Debates 16th Street Entrance to Randall Preserve",
+      "summary": "During a recent City Council discussion, concerns were raised regarding a potential primary entrance to the Randall Preserve off West 16th Street, adjacent to a new development. Some council members advised the applicant to reconsider lighting for the nearby project, noting that the 17th Street entrance is considered more suitable for the preserve.",
+      "source": "Facebook",
+      "sentiment": "MIXED"
+    },
+    {
+      "id": "cca-outreach-meeting-aug-2026",
+      "category": "LOCAL",
+      "date": "August 12, 2026",
+      "title": "Coastal Corridor Alliance to Host Outreach Meeting on Randall Preserve's Future",
+      "summary": "David Martinez announced that the Coastal Corridor Alliance will hold an outreach meeting to discuss documents pertaining to the future use of the Frank and Joan Randall Preserve/Genga. This event aims to engage the community on the ongoing planning for the preserve.",
+      "source": "Facebook",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "id": "exxonmobil-banning-ranch-proposal-jul-2026",
+      "category": "OFFICIAL",
+      "date": "July 28, 2026",
+      "title": "ExxonMobil Proposes Large-Scale Development on Banning Ranch",
+      "summary": "ExxonMobil, the owner of Banning Ranch, has proposed a large-scale development plan for 212 acres of the site, including nearly 1,400 condos, homes, a hotel, and retail space. This proposal represents a significant threat to the conservation efforts for the area.",
+      "source": "Facebook (Protecting Banning, CA's environment for wildlife and residents)",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "newport-banning-land-trust-critique-jul-2026",
+      "category": "SOCIAL",
+      "date": "July 27, 2026",
+      "title": "Concerns Raised Over Newport Banning Land Trust Board's Conservation Expertise",
+      "summary": "A recent online discussion highlighted concerns regarding the Newport Banning Land Trust's board members, alleging a lack of conservation background and potential ties to real estate developers. The critique suggests that the Trust's stated mission to steward natural land and native species may be compromised by the board's composition.",
+      "source": "Facebook",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "id": "cca-monthly-beach-cleanup-aug-2026",
+      "category": "LOCAL",
+      "date": "August 22, 2026",
+      "title": "Coastal Corridor Alliance Continues Monthly Beach Cleanups at Santa Ana River Mouth",
+      "summary": "The Coastal Corridor Alliance is continuing its regular beach cleanup efforts, held on the fourth Saturday of every month at Newport Lifeguard Tower 74, located at the Santa Ana River Mouth. These cleanups aim to remove trash and protect the local waterways and wildlife.",
+      "source": "H2OC Stormwater Program / Eventbrite",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-fairview-park-gardening-aug-2026",
+      "category": "LOCAL",
+      "date": "August 15, 2026",
+      "title": "Coastal Corridor Alliance Hosts Monthly Native Gardening at Fairview Park",
+      "summary": "The Coastal Corridor Alliance, in collaboration with the City of Costa Mesa, is regularly hosting native gardening events at Fairview Park. These efforts, held on the third Saturday of each month, involve volunteers in removing invasive plants, collecting and planting native species, and maintaining the park's natural habitats.",
+      "source": "H2OC Stormwater Program / Eventbrite",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "randall-preserve-real-estate-aug-2026",
+      "category": "LOCAL",
+      "date": "August 21, 2026",
+      "title": "Randall Preserve Proximity Highlights Local Real Estate Value",
+      "summary": "Recent real estate activity in Newport Beach, observed over the last 30 days, indicates that properties, particularly in the Newport Crest community, adjacent to or overlooking the Randall Preserve are being marketed with an emphasis on their proximity to the designated open space. These listings leverage the preserve's scenic views and natural surroundings as a significant amenity, reflecting a positive impact on local property appeal and desirability.",
+      "source": "Local Real Estate Listings / Rentable / MLS Listings",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "nmusd-parcel-debate-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 19, 2026",
+      "title": "Debate Continues Over 11-Acre NMUSD Parcel Adjacent to Randall Preserve",
+      "summary": "Negotiations are ongoing for an 11-acre parcel owned by the Newport-Mesa Unified School District (NMUSD) adjacent to the Randall Preserve, with competing proposals for its future. A developer is bidding to lease the land for nearly 200 housing units, while community advocates, including the Coastal Corridor Alliance, are pushing for its preservation as public open space, integrated with the nature preserve.",
+      "source": "OC Register (via Coastal Corridor Alliance Facebook) / Hoodline / Los Angeles Times / Facebook",
+      "sentiment": "MIXED"
+    },
+    {
+      "id": "randall-preserve-grant-aug-22-2026",
+      "category": "FUNDING",
+      "date": "August 18, 2026",
+      "title": "Santa Monica Mountains Conservancy Offers $2.0M Grant for Randall Preserve",
+      "summary": "The Santa Monica Mountains Conservancy has an open grant, 'Prop 4 – Randall Preserve,' offering $2.0 million for projects supporting the reduction of climate impacts on disadvantaged communities and the creation or expansion of outdoor recreation opportunities within the Randall Preserve. These funds are available for encumbrance or expenditure until June 30, 2028.",
+      "source": "OpenGrants",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-september-beach-cleanup-announcement-aug-2026",
+      "category": "LOCAL",
+      "date": "August 13, 2026",
+      "title": "Coastal Corridor Alliance Announces September Beach & River Mouth Cleanup",
+      "summary": "The Coastal Corridor Alliance has announced a 'Special Beach Cleanup | Especial Limpieza de Playa' scheduled for Saturday, September 19, 2026. Volunteers are invited to participate at Newport Lifeguard Tower 74, located at the Santa Ana River Mouth, to help clean and restore the coastal corridor's habitats and protect local wildlife.",
+      "source": "Eventbrite (Coastal Corridor Alliance)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-mrca-management-plan-adopted-aug-2026",
+      "category": "OFFICIAL",
+      "date": "August 12, 2026",
+      "title": "Randall Preserve Property Management Plan Formally Adopted by MRCA Governing Board",
+      "summary": "The Mountains Recreation and Conservation Authority (MRCA) Governing Board has formally adopted the Randall Preserve Property Management Plan. This comprehensive plan outlines the future stewardship of the preserve, including the development of over five miles of trails that will offer scenic views of Catalina Island, Mt. Baldy, and the Palos Verdes Peninsula.",
+      "source": "Coastal Corridor Alliance (Facebook) / L.A. Mountains (Facebook)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "schlotterbeck-recognition-aug-02-2026",
+      "category": "LOCAL",
+      "date": "August 02, 2026",
+      "title": "Melanie Schlotterbeck Credited for Advancing Randall Preserve Planning Documents",
+      "summary": "Melanie Schlotterbeck, Stewardship Consultant for the Coastal Corridor Alliance, has been specifically credited this month with significantly advancing two core planning documents for the Randall Preserve. Her two decades of conservation experience were highlighted as crucial for bringing these important documents to completion.",
+      "source": "Coastal Corridor Alliance (Facebook)",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "id": "cca-newsletter-jul-23-2026",
+      "category": "LOCAL",
+      "date": "July 23, 2026",
+      "title": "Coastal Corridor Alliance Publishes August 2026 Randall Preserve Newsletter",
+      "summary": "The Coastal Corridor Alliance has released its August 2026 Randall Preserve newsletter, providing updates on the final Randall Preserve plans, including details from the press release regarding the plans and acknowledging major contributors to their development.",
+      "source": "Coastal Corridor Alliance (Facebook)",
+      "sentiment": "NEUTRAL"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "year": "2022",
+      "month": "Dec",
+      "title": "Land Acquired",
+      "description": "387 acres on the Newport Beach coast — the Frank and Joan Randall Preserve (formerly Banning Ranch) — protected through a $50 million private gift; title held by the MRCA.",
+      "status": "completed"
+    },
+    {
+      "id": "t2",
+      "year": "2023",
+      "title": "Oil Operations Wind Down",
+      "description": "Active oil production ends; environmental assessment and remediation planning begin across the former oil field.",
+      "status": "completed"
+    },
+    {
+      "id": "t3",
+      "year": "2023–2027",
+      "title": "Oil Well Remediation",
+      "description": "More than 300 former oil wells are being capped and abandoned to environmental standards — the largest phase of cleanup, running through 2027.",
+      "status": "in-progress"
+    },
+    {
+      "id": "t4",
+      "year": "2024–2026",
+      "title": "Habitat & Resource Planning",
+      "description": "Resource management and restoration plans developed to guide the return of native coastal sage scrub, wetlands, and bluff habitats.",
+      "status": "in-progress"
+    },
+    {
+      "id": "t5",
+      "year": "2025",
+      "title": "Recreation & Open Space Plan (Draft)",
+      "description": "Draft plan proposes roughly 7 miles of public trails, gateways, and interpretive areas — currently under review.",
+      "status": "in-progress"
+    },
+    {
+      "id": "t6",
+      "year": "2026",
+      "month": "May",
+      "title": "Boundary Parcel Negotiations",
+      "description": "MRCA and Newport-Mesa Unified School District enter negotiations over an 11.36-acre parcel inside the preserve boundary.",
+      "status": "in-progress"
+    },
+    {
+      "id": "t7",
+      "year": "2027",
+      "title": "Remediation Target",
+      "description": "Targeted completion of oil-well capping and major site cleanup.",
+      "status": "future"
+    },
+    {
+      "id": "t8",
+      "year": "2027+",
+      "title": "Public Access Opens",
+      "description": "Phased opening of trails, gateways, and restored coastal habitat to the public.",
+      "status": "future"
+    }
+  ],
+  "neighborWatch": [
+    {
+      "id": "nw1",
+      "type": "FIRE",
+      "title": "Boundary Fire Safety",
+      "description": "The preserve sits in a High Fire Hazard Severity Zone. During remediation the site operator (Aera Energy) clears brush only twice a year; residents along the eastern edge have flagged flashy-fuel buildup and illegal encampments as ignition risks."
+    },
+    {
+      "id": "nw2",
+      "type": "FIRE",
+      "title": "Firebreak Pathway Proposal",
+      "description": "A proposal under discussion would add a permanent multi-use pathway along the 17th–19th Street boundary — serving as both a firebreak and an emergency-access route for fire crews."
+    },
+    {
+      "id": "nw3",
+      "type": "POLICY",
+      "title": "AB 1203 — Coastal Land Protection",
+      "description": "State bill touching coastal land protection; a committee hearing was postponed to the summer 2026 session. Public input matters most at the hearing stage."
+    },
+    {
+      "id": "nw4",
+      "type": "POLICY",
+      "title": "NMUSD Parcel Negotiations",
+      "description": "Newport-Mesa school board is in closed-session negotiations with the MRCA over the 11.36-acre parcel inside the preserve boundary (since May 19, 2026)."
+    },
+    {
+      "id": "nw5",
+      "type": "INFO",
+      "title": "Trail Status",
+      "description": "Public trails remain under development; official access is expected in 2027 or later. Please respect posted closures and boundaries."
+    }
+  ],
+  "birds": {
+    "recentSightings": [
+      {
+        "species": "Sanderling",
+        "sciName": "Calidris alba",
+        "location": "Huntington City Beach",
+        "date": "2026-12-25 16:48",
+        "count": 1,
+        "lat": 33.65151,
+        "lng": -117.99428,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sanderling_%28Calidris_alba%29_in_Breeding_Plumage_in_the_Delaware_Bay_-_Heislerville_WMA_-_Cumberland_County_-_New_Jersey_-_May_2026.jpg/330px-Sanderling_%28Calidris_alba%29_in_Breeding_Plumage_in_the_Delaware_Bay_-_Heislerville_WMA_-_Cumberland_County_-_New_Jersey_-_May_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Western Sandpiper",
+        "sciName": "Calidris mauri",
+        "location": "Huntington City Beach",
+        "date": "2026-12-25 16:48",
+        "count": 1,
+        "lat": 33.65151,
+        "lng": -117.99428,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Western_Sandpiper.jpg/330px-Western_Sandpiper.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Heermann's Gull",
+        "sciName": "Larus heermanni",
+        "location": "Huntington City Beach",
+        "date": "2026-12-25 16:48",
+        "count": 1,
+        "lat": 33.65151,
+        "lng": -117.99428,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Larus_heermanni13.JPG/330px-Larus_heermanni13.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Western Gull",
+        "sciName": "Larus occidentalis",
+        "location": "Huntington City Beach",
+        "date": "2026-12-25 16:48",
+        "count": 1,
+        "lat": 33.65151,
+        "lng": -117.99428,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg/330px-Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Semipalmated Plover",
+        "sciName": "Charadrius semipalmatus",
+        "location": "Huntington City Beach",
+        "date": "2026-12-25 16:13",
+        "count": 2,
+        "lat": 33.65151,
+        "lng": -117.99428,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Semipalmated_Plover_%28Charadrius_semipalmatus%29_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.jpg/330px-Semipalmated_Plover_%28Charadrius_semipalmatus%29_Heislerville_Wildlife_Management_Area%2C_New_Jersey%2C_USA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "California Gull",
+        "sciName": "Larus californicus",
+        "location": "Huntington City Beach",
+        "date": "2026-12-25 16:13",
+        "count": 50,
+        "lat": 33.65151,
+        "lng": -117.99428,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/CaliforniaGull.jpg/330px-CaliforniaGull.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Mourning Dove",
+        "sciName": "Zenaida macroura",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 4,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mourning_dove_perched_%2861179%29.jpg/330px-Mourning_dove_perched_%2861179%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Anna's Hummingbird",
+        "sciName": "Calypte anna",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 4,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg/330px-Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Allen's Hummingbird",
+        "sciName": "Selasphorus sasin",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 4,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Allen%27s_Hummingbird_Selasphorus_sasin_%2832540935410%29.jpg/330px-Allen%27s_Hummingbird_Selasphorus_sasin_%2832540935410%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Black-bellied Plover",
+        "sciName": "Pluvialis squatarola",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/330px-Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Long-billed Curlew",
+        "sciName": "Numenius americanus",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Long-billed_curlew_at_Drakes_Beach%2C_Point_Reyes.jpg/330px-Long-billed_curlew_at_Drakes_Beach%2C_Point_Reyes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Great Blue Heron",
+        "sciName": "Ardea herodias",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/GreatBlueHeronInARiver.jpg/330px-GreatBlueHeronInARiver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Red-tailed Hawk",
+        "sciName": "Buteo jamaicensis",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Red-tailed_Hawk_%2845812546121%29.jpg/330px-Red-tailed_Hawk_%2845812546121%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Belted Kingfisher",
+        "sciName": "Megaceryle alcyon",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BeltedKingfisherJG_Male.jpg/330px-BeltedKingfisherJG_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Nuttall's Woodpecker",
+        "sciName": "Dryobates nuttallii",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 2,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/NuttallsWoodpecker-28MAR2016.jpg/330px-NuttallsWoodpecker-28MAR2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Black Phoebe",
+        "sciName": "Sayornis nigricans",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 5,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Black_phoebe_%28Sayornis_nigricans_aquaticus%29_Palopo.jpg/330px-Black_phoebe_%28Sayornis_nigricans_aquaticus%29_Palopo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Cassin's Kingbird",
+        "sciName": "Tyrannus vociferans",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tyrannus_vociferans_163482312_%28cropped%29.jpg/330px-Tyrannus_vociferans_163482312_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Hutton's Vireo",
+        "sciName": "Vireo huttoni",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hutton%27s_Vireo_%2843379432594%29.jpg/330px-Hutton%27s_Vireo_%2843379432594%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Swinhoe's White-eye",
+        "sciName": "Zosterops simplex",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 2,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Resting_Zosterops_japonicus.jpg/330px-Resting_Zosterops_japonicus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Ruby-crowned Kinglet",
+        "sciName": "Corthylio calendula",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 3,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Regulus_calendula_MP_3.jpg/330px-Regulus_calendula_MP_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Blue-gray Gnatcatcher",
+        "sciName": "Polioptila caerulea",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 3,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Blue-gray_gnatcatcher_in_PP_%2872317%29.jpg/330px-Blue-gray_gnatcatcher_in_PP_%2872317%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Northern House Wren",
+        "sciName": "Troglodytes aedon",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 1,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/20250926_house_wren_point_meadows_PD201015.jpg/330px-20250926_house_wren_point_meadows_PD201015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Western Bluebird",
+        "sciName": "Sialia mexicana",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 2,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Western_bluebird_%28male%29.jpg/330px-Western_bluebird_%28male%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "American Pipit",
+        "sciName": "Anthus rubescens",
+        "location": "Fairview Park",
+        "date": "2026-12-25 14:49",
+        "count": 5,
+        "lat": 33.6622501,
+        "lng": -117.9386581,
+        "notable": false,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anthus_rubescens_-Harney_County%2C_Oregon%2C_USA-8.jpg/330px-Anthus_rubescens_-Harney_County%2C_Oregon%2C_USA-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      }
+    ],
+    "notableSightings": [
+      {
+        "species": "Greater Scaup",
+        "sciName": "Aythya marila",
+        "location": "Bolsa Chica Ecological Reserve",
+        "date": "2026-12-25 13:21",
+        "count": 2,
+        "lat": 33.7026531,
+        "lng": -118.050735,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Drake_Greater_scaup_%28Aythya_marila%29_Barnegat_Inlet%2C_New_Jersey%2C_USA.jpg/330px-Drake_Greater_scaup_%28Aythya_marila%29_Barnegat_Inlet%2C_New_Jersey%2C_USA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Long-tailed Duck",
+        "sciName": "Clangula hyemalis",
+        "location": "Bolsa Chica Ecological Reserve",
+        "date": "2026-12-25 13:21",
+        "count": 1,
+        "lat": 33.7026531,
+        "lng": -118.050735,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Long-tailed-duck.jpg/330px-Long-tailed-duck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Common Merganser",
+        "sciName": "Mergus merganser",
+        "location": "Newport Pier",
+        "date": "2026-12-25 09:46",
+        "count": 4,
+        "lat": 33.6059343,
+        "lng": -117.9312801,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mergus_merganser_merganser_2078_%285561922560%29.jpg/330px-Mergus_merganser_merganser_2078_%285561922560%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Little Blue Heron",
+        "sciName": "Egretta caerulea",
+        "location": "Bolsa Chica--Brightwater area",
+        "date": "2026-12-25 09:06",
+        "count": 1,
+        "lat": 33.7074915,
+        "lng": -118.0453974,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Little_Blue_Fly-By.png/330px-Little_Blue_Fly-By.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Black Scoter",
+        "sciName": "Melanitta americana",
+        "location": "Huntington Beach Pier",
+        "date": "2026-12-25 08:34",
+        "count": 1,
+        "lat": 33.653959,
+        "lng": -118.0050087,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_Scoter_From_The_Crossley_ID_Guide_Eastern_Birds.jpg/330px-Black_Scoter_From_The_Crossley_ID_Guide_Eastern_Birds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Little Blue Heron",
+        "sciName": "Egretta caerulea",
+        "location": "Bolsa Chica Ecological Reserve",
+        "date": "2026-12-25 08:26",
+        "count": 1,
+        "lat": 33.7026531,
+        "lng": -118.050735,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Little_Blue_Fly-By.png/330px-Little_Blue_Fly-By.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Long-tailed Duck",
+        "sciName": "Clangula hyemalis",
+        "location": "Bolsa Chica Ecological Reserve",
+        "date": "2026-12-25 08:26",
+        "count": 1,
+        "lat": 33.7026531,
+        "lng": -118.050735,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Long-tailed-duck.jpg/330px-Long-tailed-duck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Little Blue Heron",
+        "sciName": "Egretta caerulea",
+        "location": "Bolsa Chica Ecological Reserve",
+        "date": "2026-12-25 08:26",
+        "count": 1,
+        "lat": 33.7026531,
+        "lng": -118.050735,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Little_Blue_Fly-By.png/330px-Little_Blue_Fly-By.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Long-tailed Duck",
+        "sciName": "Clangula hyemalis",
+        "location": "Bolsa Chica Ecological Reserve",
+        "date": "2026-12-25 08:26",
+        "count": 1,
+        "lat": 33.7026531,
+        "lng": -118.050735,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Long-tailed-duck.jpg/330px-Long-tailed-duck.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Bald Eagle",
+        "sciName": "Haliaeetus leucocephalus",
+        "location": "Huntington Central Park--Shipley Nature Center",
+        "date": "2026-12-25 07:52",
+        "count": 1,
+        "lat": 33.7032414,
+        "lng": -118.0085759,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/330px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Bald Eagle",
+        "sciName": "Haliaeetus leucocephalus",
+        "location": "Huntington Central Park--Shipley Nature Center",
+        "date": "2026-12-25 07:52",
+        "count": 1,
+        "lat": 33.7032414,
+        "lng": -118.0085759,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/330px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      {
+        "species": "Bald Eagle",
+        "sciName": "Haliaeetus leucocephalus",
+        "location": "Huntington Central Park--Shipley Nature Center",
+        "date": "2026-12-25 07:52",
+        "count": 1,
+        "lat": 33.7032414,
+        "lng": -118.0085759,
+        "notable": true,
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/330px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      }
+    ],
+    "speciesCount": 40,
+    "lastBirdUpdate": "2026-12-26T17:54:38.357Z",
+    "source": "eBird · Cornell Lab of Ornithology"
+  },
+  "lastUpdated": "2026-12-26T17:54:38.357Z"
+}
